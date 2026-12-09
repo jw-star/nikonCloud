@@ -1,8 +1,8 @@
 "use client";
 
 import { cn } from "cn";
-import { ArrowUpRightIcon } from "lucide-react";
-import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import { ArrowUpRightIcon, XIcon } from "lucide-react";
+import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { TEXTURE_LABEL, TONE_LABEL, cameraLabel, textureOf } from "@/lib/recipes/filter";
 import { TONE_SWATCH, officialRecipeUrl, formatDate, paramRows, whiteBalanceLabel } from "@/lib/recipes/presentation";
 import type { Creator, Recipe } from "@/lib/recipes/types";
@@ -21,9 +21,19 @@ interface RecipeDetailProps {
 export function RecipeDetail({ recipe, creator, isSaved, onToggleSaved, onClose }: RecipeDetailProps) {
   return (
     <Dialog open={recipe !== null} onOpenChange={(open) => !open && onClose()}>
-      <DialogContent className="max-h-[92vh] gap-0 overflow-hidden p-0 sm:max-w-6xl md:grid-cols-[1.4fr_1fr]">
+      <DialogContent
+        showCloseButton={false}
+        className="max-h-[92vh] gap-0 overflow-hidden p-0 sm:max-w-6xl md:grid-cols-[1.4fr_1fr]"
+      >
         {recipe && (
           <>
+            {/* On mobile the close button sits on the photo, so it needs its own backdrop. */}
+            <DialogClose
+              aria-label="关闭"
+              className="absolute top-3 right-3 z-10 inline-flex size-9 items-center justify-center rounded-full bg-black/55 text-white ring-1 ring-white/15 backdrop-blur-md transition-colors hover:bg-black/75 focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none md:bg-transparent md:text-muted-foreground md:ring-0 md:backdrop-blur-none md:hover:bg-muted md:hover:text-foreground"
+            >
+              <XIcon className="size-4" />
+            </DialogClose>
             <div className="flex max-h-[45vh] items-center justify-center bg-neutral-950 md:max-h-[92vh]">
               <RecipeImage recipe={recipe} fit="contain" priority className="max-h-[inherit] w-full bg-neutral-950" />
             </div>
