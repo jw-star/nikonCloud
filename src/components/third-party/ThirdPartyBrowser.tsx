@@ -5,18 +5,20 @@ import { SearchIcon, XIcon } from "lucide-react";
 import { AnimatePresence } from "motion/react";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useDeferredValue, useMemo, useState, type ReactNode } from "react";
+import { FilterSelect } from "@/components/recipes/FilterSelect";
 import { MASONRY_COLUMNS } from "@/components/recipes/grid-layout";
 import { Input } from "@/components/ui/input";
-import { LOOKS, LOOK_LABEL, filterThirdParty, groupBySeries, parseLook, type Look } from "@/lib/third-party/filter";
-import type { ThirdPartyDataset } from "@/lib/third-party/types";
+import { LOOKS, LOOK_LABEL, filterThirdParty, groupBySeries, parseLook, siteOptions, type Look } from "@/lib/third-party/filter";
+import type { ThirdPartyRecipe } from "@/lib/third-party/types";
 import { replaceUrl } from "@/lib/url-state";
 import { ThirdPartyCard } from "./ThirdPartyCard";
 import { ThirdPartyDetail } from "./ThirdPartyDetail";
 
 const EAGER_CARD_COUNT = 8;
+const ALL_SITES = "all";
 
 interface ThirdPartyBrowserProps {
-  data: ThirdPartyDataset;
+  recipes: readonly ThirdPartyRecipe[];
   /** Catalogue switch rendered at the top of the sticky bar. */
   tabs: ReactNode;
   /** Right-aligned controls on the search row (install list, theme). */
@@ -30,12 +32,16 @@ function updateParam(key: string, value: string | null): void {
   replaceUrl(params);
 }
 
-export function ThirdPartyBrowser({ data, tabs, actions }: ThirdPartyBrowserProps) {
+export function ThirdPartyBrowser({ recipes, tabs, actions }: ThirdPartyBrowserProps) {
   const searchParams = useSearchParams();
   const q = searchParams.get("q") ?? "";
   const look = parseLook(searchParams.get("look"));
   const selectedId = searchParams.get("r");
   const isGrouped = searchParams.get("group") === "series";
+  const sites = useMemo(() => siteOptions(recipes), [recipes]);
+  const siteParam = searchParams.get("site");
+  // Ignore unknown sites in a shared link instead of showing an empty grid.
+  const site = sites.some((option) => option.name === siteParam) ? siteParam : null;
 
   // Local input state keeps typing smooth; adopt the URL when it changes elsewhere.
   const [query, setQuery] = useState(q);
@@ -45,16 +51,17 @@ export function ThirdPartyBrowser({ data, tabs, actions }: ThirdPartyBrowserProp
     setQuery(q);
   }
 
-  const filter = useDeferredValue(useMemo(() => ({ q, look }), [q, look]));
-  const visible = useMemo(() => filterThirdParty(data.recipes, filter), [data.recipes, filter]);
+  const filter = useDeferredValue(useMemo(() => ({ q, look, site }), [q, look, site]));
+  const visible = useMemo(() => filterThirdParty(recipes, filter), [recipes, filter]);
   // Most series hold a single recipe, so the default is one flat masonry; grouping is opt-in.
   const groups = useMemo(
     () => (isGrouped ? groupBySeries(visible) : [{ key: "all", label: "", publishedAt: "", recipes: visible }]),
     [isGrouped, visible],
   );
-  const selected = useMemo(() => data.recipes.find((r) => r.id === selectedId) ?? null, [data.recipes, selectedId]);
+  const selected = useMemo(() => recipes.find((r) => r.id === selectedId) ?? null, [recipes, selectedId]);
 
   const setLook = useCallback((next: Look) => updateParam("look", next === "all" ? null : next), []);
+  const setSite = useCallback((next: string) => updateParam("site", next === ALL_SITES ? null : next), []);
   const setSelected = useCallback((id: string | null) => updateParam("r", id), []);
   const toggleGrouped = useCallback(() => updateParam("group", isGrouped ? null : "series"), [isGrouped]);
   const reset = useCallback(() => {
@@ -62,7 +69,7 @@ export function ThirdPartyBrowser({ data, tabs, actions }: ThirdPartyBrowserProp
     if (isGrouped) params.set("group", "series");
     replaceUrl(params);
   }, [isGrouped]);
-  const isFiltered = q !== "" || look !== "all";
+  const isFiltered = q !== "" || look !== "all" || site !== null;
 
   return (
     <>
@@ -80,7 +87,7 @@ export function ThirdPartyBrowser({ data, tabs, actions }: ThirdPartyBrowserProp
                   setQuery(event.target.value);
                   updateParam("q", event.target.value || null);
                 }}
-                placeholder="方案名、系列、胶片、徕卡…"
+                placeholder="方案名、作者、胶片、徕卡…"
                 className="h-9 rounded-full bg-background/60 pr-3 pl-10"
               />
             </label>
@@ -104,6 +111,15 @@ export function ThirdPartyBrowser({ data, tabs, actions }: ThirdPartyBrowserProp
                 </button>
               ))}
             </fieldset>
+            <FilterSelect
+              label="来源"
+              value={site ?? ALL_SITES}
+              options={[
+                { value: ALL_SITES, label: "全部" },
+                ...sites.map((option) => ({ value: option.name, label: `${option.name} · ${option.count}` })),
+              ]}
+              onChange={setSite}
+            />
             <button
               type="button"
               aria-pressed={isGrouped}
@@ -120,16 +136,8 @@ export function ThirdPartyBrowser({ data, tabs, actions }: ThirdPartyBrowserProp
             <p className="flex items-center text-xs text-muted-foreground" aria-live="polite">
               <span className="font-mono text-foreground tabular-nums">{visible.length}</span>
               <span className="mx-1">/</span>
-              <span className="font-mono tabular-nums">{data.recipes.length}</span>
-              <span className="ml-1">个 NP3 · 来自</span>
-              <a
-                href={data.source.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="ml-1 text-foreground underline-offset-4 hover:underline"
-              >
-                {data.source.name}
-              </a>
+              <span className="font-mono tabular-nums">{recipes.length}</span>
+              <span className="ml-1">个 NP3</span>
               {isFiltered && (
                 <button
                   type="button"

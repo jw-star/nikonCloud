@@ -27,7 +27,8 @@
       "publishedAt": "2026-10-14",
       "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
       "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Contemporary--C-.NP3",
         "name": "Contemporary--C-.NP3",
         "size": 426
@@ -50,6 +51,10 @@
           "value": "Auto"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/contemporary-3-2000.jpg",
         "width": 1000,
@@ -105,12 +110,17 @@
       "publishedAt": "2026-10-14",
       "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
       "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Daido-Y-3.NP3",
         "name": "Daido-Y-3.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample-8-1.jpg",
         "width": 666,
@@ -171,7 +181,8 @@
       "publishedAt": "2026-10-14",
       "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
       "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Digicam-S-2.NP3",
         "name": "Digicam-S-2.NP3",
         "size": 1012
@@ -198,6 +209,10 @@
           "value": "Off / Low"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/digi-s-2000-1.jpg",
         "width": 1000,
@@ -273,7 +288,8 @@
       "publishedAt": "2026-10-14",
       "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
       "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Lomocolor-S.NP3",
         "name": "Lomocolor-S.NP3",
         "size": 1012
@@ -296,6 +312,10 @@
           "value": "-1/3 to 0 EV"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolor-s-2000.jpg",
         "width": 1000,
@@ -356,7 +376,8 @@
       "publishedAt": "2026-10-14",
       "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
       "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/N-Classic-Gold.NP3",
         "name": "N-Classic-Gold.NP3",
         "size": 1028
@@ -375,6 +396,10 @@
           "value": "Off"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/n-clasic-gold-2000-1.jpg",
         "width": 1000,
@@ -413,7 +438,8 @@
       "publishedAt": "2026-10-14",
       "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
       "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Patina-6150K.NP3",
         "name": "Patina-6150K.NP3",
         "size": 1012
@@ -428,6 +454,10 @@
           "value": "Off / Low"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-5-1800.jpg",
         "width": 1000,
@@ -492,7 +522,8 @@
       "publishedAt": "2026-08-05",
       "intro": "一个用来替代机内「鲜艳」模式的自定义方案，融合了 Provia 与 Velvia 反转片的浓郁色彩，以及早期数码相机的柔和观感。",
       "excerpt": "A custom Nikon recipe designed to replace the standard Vivid profile. It blends the punchy colors of Provia and Velvia with the soft look of early digital cameras.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/modern-fujichrome-nikon-recipe/Modern-Fujichrome.NP3",
         "name": "Modern-Fujichrome.NP3",
         "size": 1012
@@ -515,6 +546,10 @@
           "value": "-2/3 to +2/3 EV"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-smpl-2-2000.jpg",
         "width": 800,
@@ -596,7 +631,8 @@
       "publishedAt": "2026-07-04",
       "intro": "灵感来自作者在网上翻到的老幻灯片扫描，以及《X 档案》里更精致的同类色调。名字里的 Kino 是德语和北欧语里的「电影」，Chrome 则来自 80 年代 Agfachrome 幻灯片的观感。",
       "excerpt": "",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/kinochrome-s-nikon-recipe/Kinochrome-S.NP3",
         "name": "Kinochrome-S.NP3",
         "size": 1012
@@ -619,6 +655,10 @@
           "value": "-1/3 to 0 EV"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6015-auto-2200x1800.jpg",
         "width": 562,
@@ -696,7 +736,8 @@
       "publishedAt": "2026-06-13",
       "intro": "Signature 系列的第三款彩色方案：整体平衡，蓝色更突出，高光偏冷，带一点 Agfa 式的个性。",
       "excerpt": "The third colour recipe in the Signature series, Agfacolor S offers a balanced rendering with enhanced blues, cool highlights, and subtle Agfa-inspired character.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/agfacolor-s-nikon-recipe/Agfacolor-S.NP3",
         "name": "Agfacolor-S.NP3",
         "size": 1012
@@ -719,6 +760,10 @@
           "value": "-1/3 to 0 EV"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/japan-28mm-2-2000.jpg",
         "width": 709,
@@ -799,7 +844,8 @@
       "publishedAt": "2026-05-29",
       "intro": "Signature 系列成员，在共用的色调曲线上加入偏冷的富士风格渲染，专为阴天和雨天设计。",
       "excerpt": "Fujicolor S is part of the Signature Series, pairing the shared tone curve with a cooler Fujifilm-inspired rendering designed for overcast days and rainy weather.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/fujicolor-s-nikon-recipe/Fujicolor-S.NP3",
         "name": "Fujicolor-S.NP3",
         "size": 1012
@@ -822,6 +868,10 @@
           "value": "-1/3 to 0 EV"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/tomato-fujicolor-s-2000.jpg",
         "width": 800,
@@ -903,7 +953,8 @@
       "publishedAt": "2026-05-05",
       "intro": "Signature 系列成员，标准化的色调曲线配合自然暖意与均衡反差，定位是可靠的日常主力方案。",
       "excerpt": "Part of the Signature series, Kodacolor S combines a standardised tone curve with natural warmth and balanced contrast, built as a reliable everyday recipe.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/kodacolor-s-signature-nikon-recipe/Kodacolor-S.NP3",
         "name": "Kodacolor-S.NP3",
         "size": 1012
@@ -926,6 +977,10 @@
           "value": "-1/3 to 0 EV"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/cloudy-kodacolor-4-2200.jpg",
         "width": 666,
@@ -1004,12 +1059,17 @@
       "publishedAt": "2026-02-21",
       "intro": "三个版本的黑白方案组，首次引入标准化的 S 形色调曲线，后来成为 Signature 系列的基础。",
       "excerpt": "A three-variant monochrome set that introduced the standardised S-tone curve, later used as the foundation for the \"Signature\" series.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/onipan-nikon-monochrome-recipe-set/Onipan-HC.NP3",
         "name": "Onipan-HC.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-hc.jpg",
         "width": 800,
@@ -1058,12 +1118,17 @@
       "publishedAt": "2026-02-21",
       "intro": "三个版本的黑白方案组，首次引入标准化的 S 形色调曲线，后来成为 Signature 系列的基础。",
       "excerpt": "A three-variant monochrome set that introduced the standardised S-tone curve, later used as the foundation for the \"Signature\" series.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/onipan-nikon-monochrome-recipe-set/Onipan-HC--R.NP3",
         "name": "Onipan-HC--R.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-hcr.jpg",
         "width": 800,
@@ -1130,12 +1195,17 @@
       "publishedAt": "2026-02-21",
       "intro": "三个版本的黑白方案组，首次引入标准化的 S 形色调曲线，后来成为 Signature 系列的基础。",
       "excerpt": "A three-variant monochrome set that introduced the standardised S-tone curve, later used as the foundation for the \"Signature\" series.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/onipan-nikon-monochrome-recipe-set/Onipan-Std.NP3",
         "name": "Onipan-Std.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-std.jpg",
         "width": 800,
@@ -1199,7 +1269,8 @@
       "publishedAt": "2025-11-12",
       "intro": "灵感来自富士 PRO 400H 负片的均衡方案：柔和反差、自然肤色、冷色有层次，非常适合阴天和雨天。",
       "excerpt": "Inspired by Fujicolor PRO 400H, this balanced recipe brings soft contrast, natural skin tones, and depth to cool hues, making it a great match for overcast and rainy days.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/fujicolor-pro-400h-nikon-recipe/PRO400H-Plus.NP3",
         "name": "PRO400H-Plus.NP3",
         "size": 1012
@@ -1222,6 +1293,10 @@
           "value": "+1/3 and up"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-3.jpg",
         "width": 800,
@@ -1287,7 +1362,8 @@
       "publishedAt": "2025-11-12",
       "intro": "灵感来自富士 PRO 400H 负片的均衡方案：柔和反差、自然肤色、冷色有层次，非常适合阴天和雨天。",
       "excerpt": "Inspired by Fujicolor PRO 400H, this balanced recipe brings soft contrast, natural skin tones, and depth to cool hues, making it a great match for overcast and rainy days.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/fujicolor-pro-400h-nikon-recipe/PRO400H-Std.NP3",
         "name": "PRO400H-Std.NP3",
         "size": 1012
@@ -1310,6 +1386,10 @@
           "value": "+1/3 and up"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-4.jpg",
         "width": 675,
@@ -1392,7 +1472,8 @@
       "publishedAt": "2025-10-07",
       "intro": "为阴沉秋日打造的方案，用土色调和柔和的暖意营造平静、怀旧的氛围。",
       "excerpt": "Hawthorn is a Nikon recipe built for overcast autumn days. It brings a calm, nostalgic tone through earthy colours and soft warmth.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/hawthorn-nikon-recipe/Hawthorn.NP3",
         "name": "Hawthorn.NP3",
         "size": 1012
@@ -1415,6 +1496,10 @@
           "value": "-1 to -1/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-2.jpg",
         "width": 666,
@@ -1492,12 +1577,17 @@
       "publishedAt": "2025-10-07",
       "intro": "为阴沉秋日打造的方案，用土色调和柔和的暖意营造平静、怀旧的氛围。",
       "excerpt": "Hawthorn is a Nikon recipe built for overcast autumn days. It brings a calm, nostalgic tone through earthy colours and soft warmth.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/hawthorn-nikon-recipe/Juniper.NP3",
         "name": "Juniper.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/juniper-2.jpg",
         "width": 666,
@@ -1566,7 +1656,8 @@
       "publishedAt": "2025-09-22",
       "intro": "Versa 400 包含正片、负片、复古三个方案，各自处理色彩的方式不同，但共享同一套影调基础。",
       "excerpt": "Versa 400 combines three Nikon recipes: Positive, Negative, and Retro. Each one treats colour differently, but they all share the same tonal foundation.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/versa-400-nikon-recipe-set/Versa-Negative-Std-1.NP3",
         "name": "Versa-Negative-Std-1.NP3",
         "size": 1012
@@ -1589,6 +1680,10 @@
           "value": "Expose normally"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/555n.jpg",
         "width": 1000,
@@ -1658,7 +1753,8 @@
       "publishedAt": "2025-09-22",
       "intro": "Versa 400 包含正片、负片、复古三个方案，各自处理色彩的方式不同，但共享同一套影调基础。",
       "excerpt": "Versa 400 combines three Nikon recipes: Positive, Negative, and Retro. Each one treats colour differently, but they all share the same tonal foundation.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/versa-400-nikon-recipe-set/Versa-Positive-Std-1.NP3",
         "name": "Versa-Positive-Std-1.NP3",
         "size": 1012
@@ -1681,6 +1777,10 @@
           "value": "Expose normally"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/556p.jpg",
         "width": 800,
@@ -1749,7 +1849,8 @@
       "publishedAt": "2025-09-22",
       "intro": "Versa 400 包含正片、负片、复古三个方案，各自处理色彩的方式不同，但共享同一套影调基础。",
       "excerpt": "Versa 400 combines three Nikon recipes: Positive, Negative, and Retro. Each one treats colour differently, but they all share the same tonal foundation.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/versa-400-nikon-recipe-set/Versa-Retro-Std.NP3",
         "name": "Versa-Retro-Std.NP3",
         "size": 1012
@@ -1772,6 +1873,10 @@
           "value": "Expose normally"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/575r.jpg",
         "width": 800,
@@ -1838,7 +1943,8 @@
       "publishedAt": "2025-08-18",
       "intro": "最初为本地的老爷车大奖赛而做，带着夏末的暖光，在赛道之外也同样好用。",
       "excerpt": "Originally created for the local Grand Prix, Downshift carries a warm, late-summer glow that adapts easily beyond the racetrack.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/downshift-nikon-recipe/Downshift.NP3",
         "name": "Downshift.NP3",
         "size": 1012
@@ -1861,6 +1967,10 @@
           "value": "-2/3 to +2/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/downshift-nikon-recipe/dsc-3792-1.jpg",
         "width": 800,
@@ -1938,12 +2048,17 @@
       "publishedAt": "2025-07-16",
       "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
       "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-B-W-HC.NP3",
         "name": "LUX-B-W-HC.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-1.jpg",
         "width": 1000,
@@ -2015,12 +2130,17 @@
       "publishedAt": "2025-07-16",
       "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
       "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-Brass.NP3",
         "name": "LUX-Brass.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-3.jpg",
         "width": 1000,
@@ -2083,12 +2203,17 @@
       "publishedAt": "2025-07-16",
       "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
       "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-Chrome.NP3",
         "name": "LUX-Chrome.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-7.jpg",
         "width": 800,
@@ -2161,12 +2286,17 @@
       "publishedAt": "2025-07-16",
       "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
       "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-Eternal.NP3",
         "name": "LUX-Eternal.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-2.jpg",
         "width": 800,
@@ -2235,12 +2365,17 @@
       "publishedAt": "2025-07-02",
       "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
       "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-Optima-4.NP3",
         "name": "Agfa-Optima-4.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/262-1.jpg",
         "width": 666,
@@ -2319,12 +2454,17 @@
       "publishedAt": "2025-07-02",
       "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
       "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-RSX-II-1.NP3",
         "name": "Agfa-RSX-II-1.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/284.jpg",
         "width": 1000,
@@ -2403,12 +2543,17 @@
       "publishedAt": "2025-07-02",
       "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
       "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-Ultra.NP3",
         "name": "Agfa-Ultra.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/281.jpg",
         "width": 1000,
@@ -2486,12 +2631,17 @@
       "publishedAt": "2025-07-02",
       "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
       "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-XPS-160-4.NP3",
         "name": "Agfa-XPS-160-4.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/255-1.jpg",
         "width": 666,
@@ -2564,12 +2714,17 @@
       "publishedAt": "2025-07-02",
       "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
       "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfachrome-Expired.NP3",
         "name": "Agfachrome-Expired.NP3",
         "size": 1012
       },
       "settings": [],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/298.jpg",
         "width": 800,
@@ -2641,7 +2796,8 @@
       "publishedAt": "2025-06-05",
       "intro": "为自然光打造的胶片模拟方案，柔和反差加自然色彩，是拍出电影感 JPEG 的灵活底子，几乎不用后期。",
       "excerpt": "Cinematic Film 250D is a Nikon film simulation recipe built for natural light. It blends soft contrast with natural colors, offering a flexible base for cinematic-looking JPEGs with minimal editing.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/cinematic-film-250d-nikon-recipe/Cinematic-Film-250D-1.NP3",
         "name": "Cinematic-Film-250D-1.NP3",
         "size": 1012
@@ -2664,6 +2820,10 @@
           "value": "-1/3 to +2/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/dsc-3793.jpg",
         "width": 1000,
@@ -2739,7 +2899,8 @@
       "publishedAt": "2025-05-16",
       "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
       "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Chrome-Hi.NP3",
         "name": "Modern-Chrome-Hi.NP3",
         "size": 426
@@ -2762,6 +2923,10 @@
           "value": "-1/3 to +2/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-005.jpg",
         "width": 750,
@@ -2835,7 +3000,8 @@
       "publishedAt": "2025-05-16",
       "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
       "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Chrome-Lo.NP3",
         "name": "Modern-Chrome-Lo.NP3",
         "size": 426
@@ -2858,6 +3024,10 @@
           "value": "-1/3 to +2/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/modern-chrome-lo-1.jpg",
         "width": 1000,
@@ -2918,7 +3088,8 @@
       "publishedAt": "2025-05-16",
       "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
       "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Chrome-Std.NP3",
         "name": "Modern-Chrome-Std.NP3",
         "size": 426
@@ -2941,6 +3112,10 @@
           "value": "-1/3 to +2/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/modern-chrome-std-01.jpg",
         "width": 800,
@@ -3008,7 +3183,8 @@
       "publishedAt": "2025-05-16",
       "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
       "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Kodachrome.NP3",
         "name": "Modern-Kodachrome.NP3",
         "size": 426
@@ -3031,6 +3207,10 @@
           "value": "-1/3 to +2/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/083.jpg",
         "width": 1000,
@@ -3102,7 +3282,8 @@
       "publishedAt": "2025-05-03",
       "intro": "灵感来自富士 Superia Premium 400，借助 Flexible Color 为数码照片带来经典负片观感。",
       "excerpt": "Inspired by Fujifilm’s Superia Premium 400, this Nikon film simulation recipe uses Flexible Color to bring a classic negative look to your digital photos.",
-      "file": {
+      "download": {
+        "kind": "file",
         "url": "/third-party/serbanjpg/files/superia-premium-400-nikon-recipe/Superia-Premium-400.NP3",
         "name": "Superia-Premium-400.NP3",
         "size": 1014
@@ -3125,6 +3306,10 @@
           "value": "-2/3 to +1/3"
         }
       ],
+      "site": {
+        "name": "SerbanJPG",
+        "url": "https://www.serbanjpg.com/tag/nikon-recipes/"
+      },
       "cover": {
         "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-sample-01.jpg",
         "width": 1000,

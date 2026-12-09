@@ -1,4 +1,4 @@
-import type { ThirdPartyRecipe, ThirdPartySetting } from "./types";
+import type { ThirdPartyDataset, ThirdPartyRecipe, ThirdPartySetting } from "./types";
 
 export const LOOKS = ["all", "color", "mono"] as const;
 export type Look = (typeof LOOKS)[number];
@@ -12,18 +12,42 @@ export function parseLook(value: string | null): Look {
 export interface ThirdPartyFilter {
   q: string;
   look: Look;
+  /** Site name to keep, or null for every site. */
+  site: string | null;
 }
 
-export function filterThirdParty(recipes: readonly ThirdPartyRecipe[], { q, look }: ThirdPartyFilter): ThirdPartyRecipe[] {
+export function filterThirdParty(recipes: readonly ThirdPartyRecipe[], { q, look, site }: ThirdPartyFilter): ThirdPartyRecipe[] {
   const needle = q.trim().toLowerCase();
   return recipes.filter((recipe) => {
     if (look === "mono" && !recipe.isMono) return false;
     if (look === "color" && recipe.isMono) return false;
+    if (site !== null && recipe.site.name !== site) return false;
     if (!needle) return true;
-    return [recipe.name, recipe.seriesTitle, recipe.summary, recipe.intro, ...recipe.details, recipe.excerpt, recipe.author].some(
+    return [recipe.name, recipe.seriesTitle, recipe.summary, recipe.intro, ...recipe.details, recipe.excerpt, recipe.author, recipe.site.name].some(
       (field) => field.toLowerCase().includes(needle),
     );
   });
+}
+
+/** Combine per-site datasets into one list, newest post first, ties by name. */
+export function mergeDatasets(datasets: readonly ThirdPartyDataset[]): ThirdPartyRecipe[] {
+  return datasets
+    .flatMap((dataset) => dataset.recipes)
+    .toSorted((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.name.localeCompare(b.name));
+}
+
+export interface SiteOption {
+  name: string;
+  count: number;
+}
+
+/** The sites recipes come from, most recipes first, then by name. */
+export function siteOptions(recipes: readonly ThirdPartyRecipe[]): SiteOption[] {
+  const counts = new Map<string, number>();
+  for (const recipe of recipes) counts.set(recipe.site.name, (counts.get(recipe.site.name) ?? 0) + 1);
+  return [...counts]
+    .map(([name, count]) => ({ name, count }))
+    .toSorted((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }
 
 export interface SeriesGroup {
@@ -55,6 +79,8 @@ const SETTING_LABEL: Record<string, string> = {
   "wb shift": "白平衡偏移",
   "active d-lighting": "动态 D-Lighting",
   "ev compensation": "曝光补偿",
+  "exposure compensation": "曝光补偿",
+  "film grain": "胶片颗粒",
 };
 
 const CONDITION_LABEL: Record<string, string> = {

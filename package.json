@@ -10,7 +10,9 @@
     "lint": "eslint",
     "scrape": "node scripts/fetch-recipes.ts",
     "test": "vitest run",
-    "import:serbanjpg": "node scripts/import-serbanjpg.ts"
+    "import:serbanjpg": "node scripts/import-serbanjpg.ts",
+    "import:scott": "node scripts/import-scott-tucker.ts",
+    "import:blair": "node scripts/import-blair-maynes.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

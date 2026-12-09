@@ -1,6 +1,6 @@
 "use client";
 
-import { DownloadIcon } from "lucide-react";
+import { ArrowUpRightIcon, DownloadIcon } from "lucide-react";
 import { motion } from "motion/react";
 import type { ThirdPartyRecipe } from "@/lib/third-party/types";
 import { PhotoImage } from "./PhotoImage";
@@ -36,19 +36,20 @@ export function ThirdPartyCard({ recipe, onOpen, priority }: ThirdPartyCardProps
         <div className="pointer-events-none absolute inset-x-0 bottom-0 flex flex-col gap-1 bg-gradient-to-t from-black/70 via-black/25 to-transparent p-3 pt-10 text-white">
           <span className="text-sm leading-snug font-medium tracking-[-0.01em] sm:text-[15px]">{recipe.name}</span>
           <span className="truncate text-[11px] text-white/80">
-            {recipe.isMono ? "黑白" : "彩色"} · {recipe.seriesTitle}
+            {recipe.isMono ? "黑白" : "彩色"} · {recipe.seriesTitle} · {recipe.site.name}
           </span>
         </div>
       </button>
 
-      {/* Quick download without opening the detail view. */}
+      {/* Quick download without opening the detail view; external packs open the author's page. */}
       <a
-        href={recipe.file.url}
-        download={recipe.file.name}
-        aria-label={`下载 ${recipe.name} 的 NP3 文件`}
+        href={recipe.download.url}
+        {...(recipe.download.kind === "file"
+          ? { download: recipe.download.name, "aria-label": `下载 ${recipe.name} 的 NP3 文件` }
+          : { target: "_blank", rel: "noopener noreferrer", "aria-label": `去作者官网领取 ${recipe.name} 的 NP3 文件` })}
         className="absolute top-2 right-2 inline-flex size-8 items-center justify-center rounded-full bg-black/45 text-white ring-1 ring-white/15 backdrop-blur-md transition-[opacity,background-color] duration-300 hover:bg-black/70 focus-visible:opacity-100 focus-visible:ring-3 focus-visible:ring-ring/70 focus-visible:outline-none [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:opacity-100"
       >
-        <DownloadIcon className="size-4" />
+        {recipe.download.kind === "file" ? <DownloadIcon className="size-4" /> : <ArrowUpRightIcon className="size-4" />}
       </a>
     </motion.article>
   );

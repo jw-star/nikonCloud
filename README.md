@@ -10,6 +10,8 @@ Next.js 16 · Tailwind CSS 4 · shadcn/ui（Base UI）· Motion · next-themes �
 pnpm dev       # 本地开发 http://localhost:3000
 pnpm scrape    # 抓取最新方案，写入 src/data/recipes.json（约 2 分钟）
 pnpm import:serbanjpg  # 从 src/static/offline 导入第三方 NP3（需 macOS 的 sips 压缩图片）
+pnpm import:scott      # 在线抓取 Scott Tucker 的 NP3 与样片（需 curl 与 sips）
+pnpm import:blair      # 在线抓取 Blair Maynes 的 NP3 与样片（需 curl 与 sips）
 pnpm test      # 单元测试
 pnpm build     # 生产构建
 ```
@@ -32,8 +34,21 @@ pnpm build     # 生产构建
 
 ## 第三方滤镜
 
-"第三方滤镜"分类收录 SerbanJPG（Mihai Șerban）的 37 个 `.NP3` 方案，来源是 serbanjpg.com 帖子的离线副本。导入后离线副本已不在仓库里；要重新导入，把它放回 `src/static/offline` 再运行 `pnpm import:serbanjpg`。
-`scripts/import-serbanjpg.ts` 会解析帖子、按方案挑选样片（压缩到 1000px 后放进 `public/third-party/`）、复制 NP3，并生成 `src/data/third-party.json`；中文简介写在 `scripts/serbanjpg-meta.ts`。
+"第三方滤镜"分类按来源各存一份数据，`src/lib/third-party/dataset.ts` 合并后按发布时间倒序展示；来源只在卡片和详情里标注。
+
+| 来源 | 数量 | 数据 | 导入脚本 / 中文简介 |
+| --- | --- | --- | --- |
+| SerbanJPG（Mihai Șerban） | 37 | `src/data/third-party/serbanjpg.json` | `scripts/import-serbanjpg.ts` / `scripts/serbanjpg-meta.ts` |
+| Scott Tucker | 10 | `src/data/third-party/scott-tucker.json` | `scripts/import-scott-tucker.ts` / `scripts/scott-tucker-meta.ts` |
+| Blair Maynes | 7 | `src/data/third-party/blair-maynes.json` | `scripts/import-blair-maynes.ts` / `scripts/blair-maynes-meta.ts` |
+
+- SerbanJPG 来自 serbanjpg.com 的离线副本，副本已不在仓库里；要重新导入，把它放回 `src/static/offline` 再运行 `pnpm import:serbanjpg`。
+- Scott Tucker 通过 Squarespace 的 `?format=json` 在线读取博客文章，只取画廊里的样片（不含参考图和对比图），NP3 从文章里的 Dropbox 链接下载。同一篇文章的多个版本共用样片。
+- Blair Maynes 的配方页每个方案是「标题图 + 3 张样片 + 更多样片页 + Google Drive 下载」，脚本跳过写着方案名的标题图，NP3 通过 Google Drive 的直接下载地址获取。页面没有发布日期，用页面的更新时间。
+- 作者只在自己网站上发放 NP3 时（例如要填邮箱订阅），把数据里的 `download.kind` 设为 `external`：本站只收录样片和介绍，下载按钮跳转到作者页面。
+- 联网抓取的公共逻辑（curl、压缩样片）在 `scripts/lib/remote-import.ts`。
+- 样片压缩到 1000px 后放进 `public/third-party/<来源>/`。
+
 照片与 NP3 版权归原作者，仅供个人使用。
 
 ## 目录

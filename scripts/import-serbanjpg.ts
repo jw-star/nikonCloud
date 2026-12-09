@@ -3,7 +3,7 @@
  *
  *   node scripts/import-serbanjpg.ts
  *
- * Writes src/data/third-party.json and copies web-sized images (macOS `sips`) and
+ * Writes src/data/third-party/serbanjpg.json and copies web-sized images (macOS `sips`) and
  * NP3 files into public/third-party/serbanjpg/. Re-running skips images already converted.
  */
 import { execFileSync } from "node:child_process";
@@ -19,7 +19,8 @@ const OFFLINE = join(ROOT, "src/static/offline");
 const POSTS = join(OFFLINE, "posts");
 const PUBLIC_DIR = join(ROOT, "public/third-party/serbanjpg");
 const PUBLIC_URL = "/third-party/serbanjpg";
-const OUTPUT = join(ROOT, "src/data/third-party.json");
+const OUTPUT = join(ROOT, "src/data/third-party/serbanjpg.json");
+const SITE = { name: "SerbanJPG", url: "https://www.serbanjpg.com/tag/nikon-recipes/" };
 
 const MAX_EDGE = 1000;
 const JPEG_QUALITY = 55;
@@ -111,8 +112,9 @@ function buildRecipe(recipe: ParsedRecipe, post: ParsedPost, slug: string, cover
     publishedAt: post.date,
     intro: SERIES_INTRO[slug] ?? "",
     excerpt: post.excerpt,
-    file: { url: `${PUBLIC_URL}/files/${slug}/${encodeURIComponent(fileName)}`, name: fileName, size: readFileSync(sourceFile).length },
+    download: { kind: "file", url: `${PUBLIC_URL}/files/${slug}/${encodeURIComponent(fileName)}`, name: fileName, size: readFileSync(sourceFile).length },
     settings: recipe.settings,
+    site: SITE,
     cover: coverImage,
     gallery,
   };
@@ -134,7 +136,7 @@ function main() {
   }
 
   const dataset: ThirdPartyDataset = {
-    source: { name: "SerbanJPG", url: "https://www.serbanjpg.com/tag/nikon-recipes/", author: AUTHOR },
+    source: { ...SITE, author: AUTHOR },
     importedAt: new Date().toISOString(),
     recipes: recipes.toSorted((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.name.localeCompare(b.name)),
   };

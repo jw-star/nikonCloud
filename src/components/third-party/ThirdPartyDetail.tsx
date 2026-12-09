@@ -5,7 +5,7 @@ import { ArrowUpRightIcon, DownloadIcon, XIcon } from "lucide-react";
 import { useState } from "react";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { formatFileSize, translateSettings } from "@/lib/third-party/filter";
-import type { ThirdPartyRecipe } from "@/lib/third-party/types";
+import type { ThirdPartyDownload, ThirdPartyRecipe } from "@/lib/third-party/types";
 import { PhotoImage } from "./PhotoImage";
 
 interface ThirdPartyDetailProps {
@@ -81,6 +81,27 @@ function GalleryViewer({ recipe }: { recipe: ThirdPartyRecipe }) {
   );
 }
 
+const PRIMARY_BUTTON =
+  "inline-flex h-10 items-center gap-2 rounded-full bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-85 focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none";
+
+function DownloadButton({ download }: { download: ThirdPartyDownload }) {
+  if (download.kind === "external") {
+    return (
+      <a href={download.url} target="_blank" rel="noopener noreferrer" className={PRIMARY_BUTTON}>
+        <ArrowUpRightIcon className="size-4" />
+        去作者官网领取 NP3
+      </a>
+    );
+  }
+  return (
+    <a href={download.url} download={download.name} className={PRIMARY_BUTTON}>
+      <DownloadIcon className="size-4" />
+      下载 NP3
+      <span className="font-mono text-[11px] opacity-60">{formatFileSize(download.size)}</span>
+    </a>
+  );
+}
+
 const SECTION_HEADING = "text-xs tracking-[0.2em] text-muted-foreground uppercase";
 
 function DetailPanel({ recipe }: { recipe: ThirdPartyRecipe }) {
@@ -95,21 +116,22 @@ function DetailPanel({ recipe }: { recipe: ThirdPartyRecipe }) {
         <DialogTitle className="font-sans text-4xl leading-[1.05] font-semibold tracking-[-0.02em]">{recipe.name}</DialogTitle>
         <DialogDescription className="text-sm leading-relaxed text-foreground/85">{recipe.summary}</DialogDescription>
         <p className="text-xs text-muted-foreground">
-          作者 {recipe.author} · 发布于 {recipe.publishedAt}
+          来自{" "}
+          <a
+            href={recipe.site.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-foreground underline-offset-4 hover:underline focus-visible:underline focus-visible:outline-none"
+          >
+            {recipe.site.name}
+          </a>
+          {recipe.author !== recipe.site.name && ` · 作者 ${recipe.author}`} · 发布于 {recipe.publishedAt}
         </p>
       </header>
 
       <div className="flex flex-wrap items-center gap-2">
-        <a
-          href={recipe.file.url}
-          download={recipe.file.name}
-          className="inline-flex h-10 items-center gap-2 rounded-full bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-85 focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none"
-        >
-          <DownloadIcon className="size-4" />
-          下载 NP3
-          <span className="font-mono text-[11px] opacity-60">{formatFileSize(recipe.file.size)}</span>
-        </a>
-        {recipe.sourceUrl && (
+        <DownloadButton download={recipe.download} />
+        {recipe.sourceUrl && recipe.sourceUrl !== recipe.download.url.split("#")[0] && (
           <a
             href={recipe.sourceUrl}
             target="_blank"
@@ -171,10 +193,17 @@ function DetailPanel({ recipe }: { recipe: ThirdPartyRecipe }) {
           导入相机
         </h3>
         <ol className="list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-foreground/85 marker:text-muted-foreground">
-          <li>
-            把 <code className="font-mono text-xs">{recipe.file.name}</code> 放进存储卡的{" "}
-            <code className="font-mono text-xs">/NIKON/CUSTOMPC/</code> 文件夹（卡插在卡槽 1）。
-          </li>
+          {recipe.download.kind === "file" ? (
+            <li>
+              把 <code className="font-mono text-xs">{recipe.download.name}</code> 放进存储卡的{" "}
+              <code className="font-mono text-xs">/NIKON/CUSTOMPC/</code> 文件夹（卡插在卡槽 1）。
+            </li>
+          ) : (
+            <li>
+              {recipe.download.note}把其中的 NP3 文件放进存储卡的 <code className="font-mono text-xs">/NIKON/CUSTOMPC/</code>{" "}
+              文件夹（卡插在卡槽 1）。
+            </li>
+          )}
           <li>相机：照片拍摄菜单 → 管理优化校准 → 加载/保存 → 复制到相机。</li>
           <li>选择 C-1～C-9 中的一个槽位。适用于 Zf、Z6III、Z5II、Z50II 等支持 Flexible Color 的机型。</li>
         </ol>
@@ -201,7 +230,7 @@ function DetailPanel({ recipe }: { recipe: ThirdPartyRecipe }) {
       )}
 
       <footer className="mt-auto border-t border-border pt-4 text-xs leading-relaxed text-muted-foreground">
-        照片与配方版权归 {recipe.author}（serbanjpg.com）所有，仅供个人使用。
+        照片与配方版权归 {recipe.author === recipe.site.name ? `${recipe.author} ` : `${recipe.author}（${recipe.site.name}）`}所有，仅供个人使用。
       </footer>
     </div>
   );

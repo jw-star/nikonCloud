@@ -9,7 +9,7 @@ import { useRecipeFilters } from "@/hooks/useRecipeFilters";
 import { useWishlist } from "@/hooks/useWishlist";
 import { cameraOptions, filterRecipes, groupRecipes, sortRecipes } from "@/lib/recipes/filter";
 import type { RecipeDataset } from "@/lib/recipes/types";
-import type { ThirdPartyDataset } from "@/lib/third-party/types";
+import type { ThirdPartyRecipe } from "@/lib/third-party/types";
 import { CatalogTabs } from "./CatalogTabs";
 import { MasonryGrid } from "./MasonryGrid";
 import { RecipeDetail } from "./RecipeDetail";
@@ -18,7 +18,7 @@ import { WishlistSheet } from "./WishlistSheet";
 
 interface RecipeBrowserProps {
   data: RecipeDataset;
-  thirdParty: ThirdPartyDataset;
+  thirdParty: readonly ThirdPartyRecipe[];
 }
 
 export function RecipeBrowser({ data, thirdParty }: RecipeBrowserProps) {
@@ -48,7 +48,7 @@ export function RecipeBrowser({ data, thirdParty }: RecipeBrowserProps) {
     <CatalogTabs
       source={source}
       officialCount={data.recipes.length}
-      thirdPartyCount={thirdParty.recipes.length}
+      thirdPartyCount={thirdParty.length}
       onChange={setSource}
     />
   );
@@ -71,7 +71,7 @@ export function RecipeBrowser({ data, thirdParty }: RecipeBrowserProps) {
     return (
       <MotionConfig reducedMotion="user">
         <div data-catalog-top />
-        <ThirdPartyBrowser data={thirdParty} tabs={tabs} actions={actions} />
+        <ThirdPartyBrowser recipes={thirdParty} tabs={tabs} actions={actions} />
       </MotionConfig>
     );
   }
