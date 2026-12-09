@@ -1,0 +1,35 @@
+import { Suspense } from "react";
+import { MASONRY_COLUMNS } from "@/components/recipes/grid-layout";
+import { Masthead } from "@/components/recipes/Masthead";
+import { RecipeBrowser } from "@/components/recipes/RecipeBrowser";
+import { Skeleton } from "@/components/ui/skeleton";
+import { recipeDataset as data } from "@/lib/recipes/dataset";
+
+const SKELETON_HEIGHTS = ["h-72", "h-96", "h-64", "h-80", "h-96", "h-72", "h-64", "h-80"];
+
+export default function Home() {
+  return (
+    <div className="mx-auto w-full max-w-[1800px] px-4 pb-24 sm:px-8">
+      <Masthead data={data} />
+      {/* useSearchParams in the browser needs a Suspense boundary for static rendering. */}
+      <Suspense fallback={<GridSkeleton />}>
+        <RecipeBrowser data={data} />
+      </Suspense>
+      <footer className="mt-16 border-t border-border pt-6 text-xs leading-relaxed text-muted-foreground">
+        非官方项目。方案、样片与参数版权归尼康及各位创作者所有；样片实时取自尼康云创公开接口，安装请前往官方服务。
+      </footer>
+    </div>
+  );
+}
+
+function GridSkeleton() {
+  return (
+    <div className="pt-24">
+      <div className={MASONRY_COLUMNS}>
+        {SKELETON_HEIGHTS.map((height, index) => (
+          <Skeleton key={index} className={`mb-3 w-full break-inside-avoid rounded-md ${height}`} />
+        ))}
+      </div>
+    </div>
+  );
+}

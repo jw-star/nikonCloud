@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  /* Latin glyphs from Instrument Serif, CJK glyphs from Noto Serif SC (思源宋体). */
+  --font-display: var(--font-instrument-serif), var(--font-noto-serif-sc), "Songti SC", serif;
+  --font-heading: var(--font-display);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  /* Nikon yellow: reserved for "saved / active" meaning, never decoration. */
+  --color-signal: var(--signal);
+  --color-signal-foreground: var(--signal-foreground);
+
+  /* Tone swatches double as data colors in charts and chips. */
+  --color-tone-vivid: var(--tone-vivid);
+  --color-tone-natural: var(--tone-natural);
+  --color-tone-muted: var(--tone-muted);
+  --color-tone-mono: var(--tone-mono);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* Gallery neutral: near-white wall, pure-white prints, ink-black type.
+     Neutral (hue-less) so the photos' own colors read accurately. */
+  --background: oklch(0.968 0.0015 250);
+  --foreground: oklch(0.17 0.004 260);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.17 0.004 260);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.93 0.002 250);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.935 0.002 250);
+  --muted-foreground: oklch(0.47 0.006 260);
+  --accent: oklch(0.925 0.003 250);
+  --accent-foreground: var(--foreground);
+  --destructive: oklch(0.56 0.2 28);
+  --border: oklch(0.885 0.003 250);
+  --input: oklch(0.86 0.004 250);
+  --ring: oklch(0.62 0.13 90);
+
+  --signal: oklch(0.86 0.175 95);
+  --signal-foreground: oklch(0.2 0.03 80);
+
+  --tone-vivid: oklch(0.64 0.19 35);
+  --tone-natural: oklch(0.6 0.1 150);
+  --tone-muted: oklch(0.64 0.05 240);
+  --tone-mono: oklch(0.4 0 0);
+
+  --grain-opacity: 0.035;
+}
+
+.dark {
+  /* Neutral charcoal, like a darkroom viewing wall. */
+  --background: oklch(0.15 0.002 260);
+  --foreground: oklch(0.95 0.002 250);
+  --card: oklch(0.2 0.003 260);
+  --card-foreground: var(--foreground);
+  --popover: oklch(0.21 0.003 260);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.95 0.002 250);
+  --primary-foreground: oklch(0.17 0.003 260);
+  --secondary: oklch(0.25 0.003 260);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.23 0.003 260);
+  --muted-foreground: oklch(0.7 0.005 250);
+  --accent: oklch(0.27 0.004 260);
+  --accent-foreground: var(--foreground);
+  --destructive: oklch(0.68 0.18 25);
+  --border: oklch(1 0 0 / 9%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.8 0.15 95);
+
+  --signal: oklch(0.88 0.17 95);
+  --signal-foreground: oklch(0.18 0.03 80);
+
+  --tone-vivid: oklch(0.72 0.17 40);
+  --tone-natural: oklch(0.72 0.11 150);
+  --tone-muted: oklch(0.74 0.05 240);
+  --tone-mono: oklch(0.82 0 0);
+
+  --grain-opacity: 0.05;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  /* Instrument Serif ships one weight; never fake-bold it next to the CJK face. */
+  .font-display {
+    font-synthesis-weight: none;
+  }
+
+  /* Film-grain atmosphere; pointer-events none so it never blocks input. */
+  .grain::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    pointer-events: none;
+    opacity: var(--grain-opacity);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    mix-blend-mode: multiply;
+  }
+  .dark .grain::before {
+    mix-blend-mode: screen;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
