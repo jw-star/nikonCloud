@@ -9,6 +9,7 @@ Next.js 16 · Tailwind CSS 4 · shadcn/ui（Base UI）· Motion · next-themes �
 ```bash
 pnpm dev       # 本地开发 http://localhost:3000
 pnpm scrape    # 抓取最新方案，写入 src/data/recipes.json（约 2 分钟）
+pnpm import:serbanjpg  # 从 src/static/offline 导入第三方 NP3（需 macOS 的 sips 压缩图片）
 pnpm test      # 单元测试
 pnpm build     # 生产构建
 ```
@@ -28,6 +29,12 @@ pnpm build     # 生产构建
 官方样片地址带 CloudFront 签名，**约 1 小时过期**，所以不存储。
 `/api/thumb/[owner]/[id]` 会实时换取签名地址并代理图片，返回长缓存头（浏览器 1 天、CDN 30 天）。
 上游接口单次要 1–7 秒，部署在带 CDN 的平台上（如 Vercel）后，每张图只有第一次访问会慢。
+
+## 第三方滤镜
+
+"第三方滤镜"分类收录 SerbanJPG（Mihai Șerban）的 37 个 `.NP3` 方案，来源是 serbanjpg.com 帖子的离线副本。导入后离线副本已不在仓库里；要重新导入，把它放回 `src/static/offline` 再运行 `pnpm import:serbanjpg`。
+`scripts/import-serbanjpg.ts` 会解析帖子、按方案挑选样片（压缩到 1000px 后放进 `public/third-party/`）、复制 NP3，并生成 `src/data/third-party.json`；中文简介写在 `scripts/serbanjpg-meta.ts`。
+照片与 NP3 版权归原作者，仅供个人使用。
 
 ## 目录
 

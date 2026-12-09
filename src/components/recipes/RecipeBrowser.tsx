@@ -3,10 +3,14 @@
 import { MotionConfig } from "motion/react";
 import { useDeferredValue, useMemo } from "react";
 import { ThemeToggle } from "@/components/theme/ThemeToggle";
+import { ThirdPartyBrowser } from "@/components/third-party/ThirdPartyBrowser";
+import { useCatalogSource } from "@/hooks/useCatalogSource";
 import { useRecipeFilters } from "@/hooks/useRecipeFilters";
 import { useWishlist } from "@/hooks/useWishlist";
 import { cameraOptions, filterRecipes, groupRecipes, sortRecipes } from "@/lib/recipes/filter";
 import type { RecipeDataset } from "@/lib/recipes/types";
+import type { ThirdPartyDataset } from "@/lib/third-party/types";
+import { CatalogTabs } from "./CatalogTabs";
 import { MasonryGrid } from "./MasonryGrid";
 import { RecipeDetail } from "./RecipeDetail";
 import { Toolbar } from "./Toolbar";
@@ -14,9 +18,11 @@ import { WishlistSheet } from "./WishlistSheet";
 
 interface RecipeBrowserProps {
   data: RecipeDataset;
+  thirdParty: ThirdPartyDataset;
 }
 
-export function RecipeBrowser({ data }: RecipeBrowserProps) {
+export function RecipeBrowser({ data, thirdParty }: RecipeBrowserProps) {
+  const [source, setSource] = useCatalogSource();
   const { filters, setFilters, resetFilters, selectedId, setSelectedId } = useRecipeFilters();
   const wishlist = useWishlist();
   // Keep typing responsive: the grid re-renders with a deferred copy of the filters.
@@ -38,9 +44,43 @@ export function RecipeBrowser({ data }: RecipeBrowserProps) {
   );
   const selected = selectedId ? (byId.get(selectedId) ?? null) : null;
 
+  const tabs = (
+    <CatalogTabs
+      source={source}
+      officialCount={data.recipes.length}
+      thirdPartyCount={thirdParty.recipes.length}
+      onChange={setSource}
+    />
+  );
+  const actions = (
+    <>
+      <WishlistSheet
+        recipes={savedRecipes}
+        onOpen={(id) => {
+          setSource("official");
+          setSelectedId(id);
+        }}
+        onRemove={wishlist.remove}
+        onClear={wishlist.clear}
+      />
+      <ThemeToggle />
+    </>
+  );
+
+  if (source === "third") {
+    return (
+      <MotionConfig reducedMotion="user">
+        <div data-catalog-top />
+        <ThirdPartyBrowser data={thirdParty} tabs={tabs} actions={actions} />
+      </MotionConfig>
+    );
+  }
+
   return (
     <MotionConfig reducedMotion="user">
-      <div className="sticky top-0 z-40 -mx-4 border-b border-border/70 bg-background/75 px-4 py-3 backdrop-blur-xl backdrop-saturate-150 sm:-mx-8 sm:px-8">
+      <div data-catalog-top />
+      <div className="sticky top-0 z-40 -mx-4 flex flex-col gap-3 border-b border-border/70 bg-background/75 px-4 py-3 backdrop-blur-xl backdrop-saturate-150 sm:-mx-8 sm:px-8">
+        {tabs}
         <Toolbar
           filters={filters}
           cameras={cameras}
@@ -48,12 +88,7 @@ export function RecipeBrowser({ data }: RecipeBrowserProps) {
           totalCount={data.recipes.length}
           onChange={setFilters}
           onReset={resetFilters}
-          actions={
-            <>
-              <WishlistSheet recipes={savedRecipes} onOpen={setSelectedId} onRemove={wishlist.remove} onClear={wishlist.clear} />
-              <ThemeToggle />
-            </>
-          }
+          actions={actions}
         />
       </div>
 

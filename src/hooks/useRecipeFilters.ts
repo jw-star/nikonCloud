@@ -3,14 +3,9 @@
 import { useSearchParams } from "next/navigation";
 import { useCallback, useMemo } from "react";
 import { filtersFromParams, filtersToParams, type FilterState } from "@/lib/recipes/filter";
+import { replaceUrl } from "@/lib/url-state";
 
 const SELECTED_PARAM = "r";
-
-function replaceUrl(params: URLSearchParams): void {
-  const query = params.toString();
-  // Native history updates are picked up by useSearchParams without a server round trip.
-  window.history.replaceState(null, "", query ? `?${query}` : window.location.pathname);
-}
 
 export interface RecipeFiltersApi {
   filters: FilterState;

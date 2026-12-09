@@ -4,6 +4,7 @@ import { Masthead } from "@/components/recipes/Masthead";
 import { RecipeBrowser } from "@/components/recipes/RecipeBrowser";
 import { Skeleton } from "@/components/ui/skeleton";
 import { recipeDataset as data } from "@/lib/recipes/dataset";
+import { thirdPartyDataset } from "@/lib/third-party/dataset";
 
 const SKELETON_HEIGHTS = ["h-72", "h-96", "h-64", "h-80", "h-96", "h-72", "h-64", "h-80"];
 
@@ -13,10 +14,10 @@ export default function Home() {
       <Masthead data={data} />
       {/* useSearchParams in the browser needs a Suspense boundary for static rendering. */}
       <Suspense fallback={<GridSkeleton />}>
-        <RecipeBrowser data={data} />
+        <RecipeBrowser data={data} thirdParty={thirdPartyDataset} />
       </Suspense>
       <footer className="mt-16 border-t border-border pt-6 text-xs leading-relaxed text-muted-foreground">
-        非官方项目。方案、样片与参数版权归尼康及各位创作者所有；样片实时取自尼康云创公开接口，安装请前往官方服务。
+        非官方项目。方案、样片与参数版权归尼康及各位创作者所有；样片实时取自尼康云创公开接口，安装请前往官方服务。第三方滤镜的照片与 NP3 文件版权归原作者（SerbanJPG / Mihai Șerban）所有，仅供个人使用。
       </footer>
     </div>
   );

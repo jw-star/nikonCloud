@@ -1,0 +1,3187 @@
+{
+  "source": {
+    "name": "SerbanJPG",
+    "url": "https://www.serbanjpg.com/tag/nikon-recipes/",
+    "author": "Mihai Șerban"
+  },
+  "importedAt": "2026-12-09T12:16:56.489Z",
+  "recipes": [
+    {
+      "id": "serbanjpg-contemporary-c",
+      "name": "Contemporary [C]",
+      "summary": "作者自己的现代纪实方案：色彩自然、反差均衡，中性色偏暖，是可靠的 JPEG 后期底子。",
+      "details": [
+        "作者自己诠释的现代纪实方案。它不追求色彩准确，而是用个性和细微的色彩偏移来记录日常，不让画面处理喧宾夺主。",
+        "特点是反差均衡、暗部深沉、中性色偏暖、冷色自然。听起来有点反直觉（也可能看起来像是在修正洋红偏色）：方案靠白平衡偏移来抵消调色里加入的部分暖意，从而保持有机的观感。"
+      ],
+      "tips": [
+        "把它当成尼康「中性（NL）」的替代底子：色彩处理明显但克制，给后期留足空间。",
+        "用的是滑块而不是色调曲线，可以在 NX Studio 里按喜好调整反差、锐化和清晰度。",
+        "场景仍然偏暖时，把白平衡偏移往冷的方向推（B2.00 G0.50）。"
+      ],
+      "isMono": false,
+      "seriesSlug": "the-nikon-recipe-archive-vol-1",
+      "seriesTitle": "The Nikon Recipe Archive: Vol. 1",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/the-nikon-recipe-archive-vol-1/",
+      "publishedAt": "2026-10-14",
+      "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
+      "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Contemporary--C-.NP3",
+        "name": "Contemporary--C-.NP3",
+        "size": 426
+      },
+      "settings": [
+        {
+          "label": "White Balance (outdoors)",
+          "value": "Natural Light Auto"
+        },
+        {
+          "label": "White Balance (artificial light)",
+          "value": "Auto A2"
+        },
+        {
+          "label": "WB Shift",
+          "value": "B1.00 G0.50"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Auto"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/contemporary-3-2000.jpg",
+        "width": 1000,
+        "height": 750
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/contemporary-3-2000.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/contemporary-4-2000.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/contemporary-5-2000-2000.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/contemporary-1-2000.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/contemporary-2-2000.jpg",
+          "width": 1000,
+          "height": 750
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-daido-y-3",
+      "name": "Daido Y-3",
+      "summary": "灵感来自森山大道为 adidas Y-3 拍的广告：保留颗粒和高反差，但影调更有层次。",
+      "details": [
+        "灵感来自森山大道为 adidas Y-3 拍摄的 2025 秋冬广告。提到森山大道，人们会想到极端的反差、压死的黑和过曝的白（《野狗》令人过目不忘），但他的 Y-3 广告是更精致的版本：粗粝和反差还在，影调却更有层次。",
+        "这个方案就是想把那种观感带到尼康相机上，借助更高的清晰度和颗粒来完成。"
+      ],
+      "tips": [
+        "以「单色（MC）」加黄色滤镜效果为基础，所以能配合 Zf 的黑白拨杆（老款尼康相机也能用）。",
+        "设计时就配合机内颗粒使用（中、强度 5）。",
+        "关闭动态 D-Lighting 效果最好，按需用曝光补偿。",
+        "针对中等反差场景优化；强光下会丢失暗部或高光细节。"
+      ],
+      "isMono": true,
+      "seriesSlug": "the-nikon-recipe-archive-vol-1",
+      "seriesTitle": "The Nikon Recipe Archive: Vol. 1",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/the-nikon-recipe-archive-vol-1/",
+      "publishedAt": "2026-10-14",
+      "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
+      "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Daido-Y-3.NP3",
+        "name": "Daido-Y-3.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample-8-1.jpg",
+        "width": 666,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample-8-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample-6.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample15.jpg",
+          "width": 1000,
+          "height": 675
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample-10.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample-2-1.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/daido-y3-sample-3-1.jpg",
+          "width": 666,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-digicam-s",
+      "name": "Digicam S",
+      "summary": "把 2000 年代 CCD 卡片机的数码怀旧带到现代尼康传感器上，柔和又饱和。",
+      "details": [
+        "一个把 2000 年代卡片机的数码怀旧带到现代尼康传感器上的实验。它没有模仿某块具体的传感器，而是试图复现 CCD 观感常见的柔和与饱和，其中一些特点后来被更鲜艳的 Modern Fujichrome 继承。",
+        "当场景或主体本身色彩丰富时，它能给随手拍带来一点惊喜。不过作者也坦言，CCD 观感已经有点被神化了：小传感器、有限的动态范围、色彩科学和直闪都起了作用，现代优化校准只能模仿一部分。不妨把它看作对那个年代的致敬，而不是忠实复刻。"
+      ],
+      "tips": [
+        "多试试白平衡：作者用过自然光自动和固定 5600K，加或不加绿色偏移都有。",
+        "用闪光灯时，白平衡设为「闪光灯」并以 B2.00 偏移为起点。",
+        "作者一般关闭动态 D-Lighting 以保留色彩密度和反差；略微欠曝色彩会更浓。",
+        "肤色时好时坏，随手拍够用，但不适合人像。"
+      ],
+      "isMono": false,
+      "seriesSlug": "the-nikon-recipe-archive-vol-1",
+      "seriesTitle": "The Nikon Recipe Archive: Vol. 1",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/the-nikon-recipe-archive-vol-1/",
+      "publishedAt": "2026-10-14",
+      "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
+      "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Digicam-S-2.NP3",
+        "name": "Digicam-S-2.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A1.00"
+        },
+        {
+          "label": "White Balance (flash)",
+          "value": "Flash"
+        },
+        {
+          "label": "WB Shift (flash)",
+          "value": "B2.00"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/digi-s-2000-1.jpg",
+        "width": 1000,
+        "height": 562
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/digi-s-2000-1.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/digi-sample-2000.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/standardccd-1-2000.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/standardccd-2-2000-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/standardccd-8-2000.jpg",
+          "width": 799,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/standardccd-9-2000.jpg",
+          "width": 1000,
+          "height": 800
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/flash-3-2000.jpg",
+          "width": 1000,
+          "height": 800
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/flash-2-2000.jpg",
+          "width": 1000,
+          "height": 800
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/standardccd-3-2000-1.jpg",
+          "width": 1000,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-lomocolor-s",
+      "name": "Lomocolor S",
+      "summary": "Signature 系列的低饱和复古方案，灵感来自过期胶卷的种种瑕疵。",
+      "details": [
+        "Signature S 系列里的低饱和复古方案，灵感来自过期胶卷的种种不完美。",
+        "其他 S 系列方案（Kodacolor S、Fujicolor S、Agfacolor S）都迭代后发在了博客上，Lomocolor S 则在今年早些时候先分享给了 Ko-fi 上的支持者，之后一直躺在存储卡里。它没什么问题，只是作者很少用复古方案，夏天更少；如今北半球的光线变柔和了，正适合公开发布。",
+        "Signature（S）系列的共同原则：统一的 S 形色调曲线（方便后期，也方便在不同方案甚至彩色和黑白之间切换）、均衡反差和深沉的黑、白平衡不被调色绑架、饱和度自然、红色可信不偏橙也不偏洋红。"
+      ],
+      "tips": [
+        "其他 Signature S 方案的通用建议同样适用。",
+        "晴天用阴天白平衡（或 5900K），场景适合冷色调时换成自然光自动。",
+        "饱和度较低，所以对大幅改变白平衡更宽容，甚至鼓励大胆尝试（比如用「阴影」或 8000K 试试）。"
+      ],
+      "isMono": false,
+      "seriesSlug": "the-nikon-recipe-archive-vol-1",
+      "seriesTitle": "The Nikon Recipe Archive: Vol. 1",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/the-nikon-recipe-archive-vol-1/",
+      "publishedAt": "2026-10-14",
+      "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
+      "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Lomocolor-S.NP3",
+        "name": "Lomocolor-S.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Cloudy (or Natural Light Auto)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A0.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to 0 EV"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolor-s-2000.jpg",
+        "width": 1000,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolor-s-2000.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolors-8-2000.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolors-1-2000.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolors-14-2000-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolors-12-2000.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolors-7-2000.jpg",
+          "width": 799,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/lomocolors-11-2000.jpg",
+          "width": 667,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-n-classic-gold",
+      "name": "N Classic Gold",
+      "summary": "复刻松下 Lumix L10 的 L.Classic Gold：温暖的金色调，像加了一片暖色滤镜。",
+      "details": [
+        "松下在 Lumix L10 上推出 L.Classic Gold 时，作者好奇这种温暖的金色调能否移植到尼康上，调到足够接近后发在了 Threads 上，本来没打算常用。",
+        "结果它成了作者这个夏天最常用的方案之一：每次需要「暖色滤镜」时效果都很稳定，JPEG 也方便后期。"
+      ],
+      "tips": [],
+      "isMono": false,
+      "seriesSlug": "the-nikon-recipe-archive-vol-1",
+      "seriesTitle": "The Nikon Recipe Archive: Vol. 1",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/the-nikon-recipe-archive-vol-1/",
+      "publishedAt": "2026-10-14",
+      "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
+      "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/N-Classic-Gold.NP3",
+        "name": "N-Classic-Gold.NP3",
+        "size": 1028
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or Auto A1)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A1.00 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/n-clasic-gold-2000-1.jpg",
+        "width": 1000,
+        "height": 864
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/n-clasic-gold-2000-1.jpg",
+          "width": 1000,
+          "height": 864
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/classic-gold-2600.jpg",
+          "width": 1000,
+          "height": 404
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-patina-6150k",
+      "name": "Patina 6150K",
+      "summary": "Hawthorn 的重制版：暗部更低、固定 6150K 白平衡，给阴郁秋日更强的戏剧感。",
+      "details": [
+        "Hawthorn 的重制版，为阴郁的秋日增添更强的戏剧感。作者秋天仍然爱用 Hawthorn，但有时觉得它太柔、反差不够。",
+        "Patina 起初只是想做一个暗部亮度降到最低的版本，结果（一如既往）越玩越投入，试了不同的白平衡和色彩处理，最终版本已经差异大到可以算一个独立方案。"
+      ],
+      "tips": [
+        "作者喜欢它的低调观感，但暗部太重时也可以适当过曝。",
+        "整体饱和度相当克制，但偏爱黄色和橙色。"
+      ],
+      "isMono": false,
+      "seriesSlug": "the-nikon-recipe-archive-vol-1",
+      "seriesTitle": "The Nikon Recipe Archive: Vol. 1",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/the-nikon-recipe-archive-vol-1/",
+      "publishedAt": "2026-10-14",
+      "intro": "作者 NX Studio 方案库里的 Nikon Zf 方案合集：有实验品、偶尔的心头好，也有一直没单独写文章的方案。与其让它们躺在下拉菜单或存储卡里，不如分享出来。",
+      "excerpt": "Nikon Zf recipes from my NX Studio library: the experiments, the occasional favorites and the ones that never got a full blog post.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/the-nikon-recipe-archive-vol-1/Patina-6150K.NP3",
+        "name": "Patina-6150K.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "6150K"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-5-1800.jpg",
+        "width": 1000,
+        "height": 667
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-5-1800.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-2-2000-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-4-2000.jpg",
+          "width": 833,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-1-2000.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-3-2000.jpg",
+          "width": 675,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-7-1800.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/the-nikon-recipe-archive-vol-1/patina-sample-6-2000.jpg",
+          "width": 1000,
+          "height": 562
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-modern-fujichrome",
+      "name": "Modern Fujichrome",
+      "summary": "用来替代「鲜艳」模式：Provia、Velvia 的浓郁色彩，加上 CCD 时代的柔和与数码怀旧。",
+      "details": [
+        "作者扫街时通常用一个通用方案（Kodacolor S 或 Fujicolor S），但总会遇到因为颜色而吸引人的画面，需要一个更浓烈的方案。尼康自带的「鲜艳」饱和度够，但照片缺少味道，于是有了这个替代品。",
+        "灵感自然来自反转片，主要是富士 Velvia 和 Provia。作者先把饱和度推到极端，再一点点降到不溢色为止；但绿色会变得像荧光一样假，欠曝时红色也太重。为了解决这个问题，又参考了富士传奇的 Super CCD 传感器，尤其是 Finepix S5 Pro 上的 Fujichrome 模式。",
+        "最终的 Modern Fujichrome 是对 Provia 和 Velvia 的重新诠释，加入了作者印象里 CCD 相机特有的柔和与数码怀旧。它没有一开始预想的那么冲，但作为「鲜艳」的替代品正合适。"
+      ],
+      "tips": [
+        "白平衡尽量自然，甚至略暖一些。",
+        "对曝光错误的容忍度很低，可能需要经常用曝光补偿拨盘。"
+      ],
+      "isMono": false,
+      "seriesSlug": "modern-fujichrome-nikon-recipe",
+      "seriesTitle": "Modern Fujichrome",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/modern-fujichrome-nikon-recipe/",
+      "publishedAt": "2026-08-05",
+      "intro": "一个用来替代机内「鲜艳」模式的自定义方案，融合了 Provia 与 Velvia 反转片的浓郁色彩，以及早期数码相机的柔和观感。",
+      "excerpt": "A custom Nikon recipe designed to replace the standard Vivid profile. It blends the punchy colors of Provia and Velvia with the soft look of early digital cameras.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/modern-fujichrome-nikon-recipe/Modern-Fujichrome.NP3",
+        "name": "Modern-Fujichrome.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A1.00 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-2/3 to +2/3 EV"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-smpl-2-2000.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-smpl-2-2000.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-85-1-2000.jpg",
+          "width": 1000,
+          "height": 712
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-85-3-2000.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-85-4-2200.jpg",
+          "width": 752,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-smpl-4-2000.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-smpl-3-1700.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-smpl-5-1800.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/railyard-fujichrome.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-40-6.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-fujichrome-nikon-recipe/fujichrome-40-7-1.jpg",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-kinochrome-s",
+      "name": "Kinochrome S",
+      "summary": "灵感来自 80 年代 Agfachrome 幻灯片和《X 档案》的色调，重个性、偏电影感。",
+      "details": [
+        "起点是作者在网上找老幻灯片扫描时偶然看到的一种色调，那种颜色和氛围让他念念不忘；后来又在《X 档案》的一些镜头里看到了类似但更精致的配色，成了第二个参考。",
+        "名字同时致敬这两者：Kino 在德语和北欧语言里是「电影」，Chrome 来自 80 年代 Agfachrome 幻灯片的观感。",
+        "因为影调属于 Signature 系列，所以归入其中，但它更看重个性而不是通用性。为了贯彻这个方向，作者刻意让观感更柔和，色彩偏移也比平时更大。"
+      ],
+      "tips": [
+        "先用你习惯的自动白平衡；想要更多暖意就换成阴天或固定色温。",
+        "暗部染色很重，建议关闭动态 D-Lighting，除非在强光下拍摄。",
+        "肤色确实不自然，但和整体气质很搭，可以大胆利用；后期稍降饱和度和反差会有帮助。",
+        "加点颗粒更好（从「小、强度 2」开始调整）。"
+      ],
+      "isMono": false,
+      "seriesSlug": "kinochrome-s-nikon-recipe",
+      "seriesTitle": "Kinochrome S",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/kinochrome-s-nikon-recipe/",
+      "publishedAt": "2026-07-04",
+      "intro": "灵感来自作者在网上翻到的老幻灯片扫描，以及《X 档案》里更精致的同类色调。名字里的 Kino 是德语和北欧语里的「电影」，Chrome 则来自 80 年代 Agfachrome 幻灯片的观感。",
+      "excerpt": "",
+      "file": {
+        "url": "/third-party/serbanjpg/files/kinochrome-s-nikon-recipe/Kinochrome-S.NP3",
+        "name": "Kinochrome-S.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or Cloudy)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A0.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to 0 EV"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6015-auto-2200x1800.jpg",
+        "width": 562,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6015-auto-2200x1800.jpg",
+          "width": 562,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-5970-auto-2200x2200.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6094-auto-2200x1800-1.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6016-auto-2200x1800.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/kinochrome-s-2400x1800.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6306-auto-2200x1800.jpg",
+          "width": 716,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6247-auto-2200x1800.jpg",
+          "width": 765,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6296-auto-2200x1800.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/kinochrome-s-nikon-recipe/dsc-6279-auto-2200x1800.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-agfacolor-s",
+      "name": "Agfacolor S",
+      "summary": "Signature 系列第三款：蓝色更通透、高光偏冷，中间调带一点洋红，有 Agfa 的个性。",
+      "details": [
+        "原本是一年多前 Agfa Legacy 套装里没发布的草稿，灵感来自 Agfachrome CTx 100 反转片。作者把它重新打磨，纳入 Signature 系列，同时保留了部分原有特色。",
+        "Kodacolor S 和 Fujicolor S 都会压低蓝色饱和度，Agfacolor S 则让蓝色保持自然甚至略微增强。调色也围绕这一点展开：高光偏冷（作者很少这样做），中间调带一点洋红；为了不让浓郁的蓝色把暗部压得太重，阴影里加了些偏暖的黄绿色。",
+        "最初是为以蓝天为背景的极简构图设计的，后来发现它远比预想的百搭：观感足够克制，适合日常纪实，又有足够的个性，配老镜头尤其好看。",
+        "Signature（S）系列的共同原则：统一的 S 形色调曲线（方便后期，也方便在不同方案甚至彩色和黑白之间切换）、均衡反差和深沉的黑、白平衡不被调色绑架、饱和度自然、红色可信不偏橙也不偏洋红。"
+      ],
+      "tips": [
+        "晴天作者常用阴天白平衡（或 5900K），场景适合冷色调时换成自然光自动。",
+        "白平衡偏移设到 G0.25（甚至 G0.50），避免洋红把中间调完全占据。",
+        "正常曝光，按需使用动态 D-Lighting（适用于所有 Signature 方案）。",
+        "街拍和纪实中的肤色一般比较自然；专门拍人像时另选方案更好。"
+      ],
+      "isMono": false,
+      "seriesSlug": "agfacolor-s-nikon-recipe",
+      "seriesTitle": "Agfacolor S",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/agfacolor-s-nikon-recipe/",
+      "publishedAt": "2026-06-13",
+      "intro": "Signature 系列的第三款彩色方案：整体平衡，蓝色更突出，高光偏冷，带一点 Agfa 式的个性。",
+      "excerpt": "The third colour recipe in the Signature series, Agfacolor S offers a balanced rendering with enhanced blues, cool highlights, and subtle Agfa-inspired character.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/agfacolor-s-nikon-recipe/Agfacolor-S.NP3",
+        "name": "Agfacolor-S.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Cloudy (or Natural Light Auto)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A0.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to 0 EV"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/japan-28mm-2-2000.jpg",
+        "width": 709,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/japan-28mm-2-2000.jpg",
+          "width": 709,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/japan-28mm-4-2000.jpg",
+          "width": 780,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/greenspring.jpg",
+          "width": 1000,
+          "height": 703
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/springblossom.jpg",
+          "width": 1000,
+          "height": 833
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/japan-post-2200.jpg",
+          "width": 1000,
+          "height": 516
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/boat-detail.jpg",
+          "width": 1000,
+          "height": 666
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/surveillance.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/50mm-detail.jpg",
+          "width": 677,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/40mm-detail-2000-1.jpg",
+          "width": 1000,
+          "height": 696
+        },
+        {
+          "src": "/third-party/serbanjpg/agfacolor-s-nikon-recipe/japan-50mm-6-1800.jpg",
+          "width": 854,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-fujicolor-s",
+      "name": "Fujicolor S",
+      "summary": "Signature 系列的富士版本：默认接近 PRO 400H，绿色偏冷，专为阴天和雨天设计。",
+      "details": [
+        "更新了色调曲线，重新平衡了色彩处理。默认渲染接近富士 PRO 400H，配合更暖的白平衡又能往 Superia Premium 400 的方向靠。",
+        "这是作者阴天、雨天的首选，也适合想要富士胶片那种偏冷绿色的时候。和 Kodacolor S 相比整体更中性一点，但仍保留些许暖意（没有额外混入琥珀色）。",
+        "调色最初受 PRO 400H 扫描里常见的淡淡洋红启发，并且可以通过机内白平衡色调偏移来加强或抵消。绿色和黄色经过重新平衡，观感介于 PRO400H Plus 的明亮和 Superia Premium 400 的风格化之间，也避免了树叶显得假、黄绿色之间分离不自然的问题。",
+        "Signature（S）系列的共同原则：统一的 S 形色调曲线（方便后期，也方便在不同方案甚至彩色和黑白之间切换）、均衡反差和深沉的黑、白平衡不被调色绑架、饱和度自然、红色可信不偏橙也不偏洋红。"
+      ],
+      "tips": [
+        "最适合阴天或雨天；直射阳光下，明亮的黄绿色容易喧宾夺主。",
+        "正常曝光，按需使用动态 D-Lighting（适用于所有 Signature 方案）。"
+      ],
+      "isMono": false,
+      "seriesSlug": "fujicolor-s-nikon-recipe",
+      "seriesTitle": "Fujicolor S",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/fujicolor-s-nikon-recipe/",
+      "publishedAt": "2026-05-29",
+      "intro": "Signature 系列成员，在共用的色调曲线上加入偏冷的富士风格渲染，专为阴天和雨天设计。",
+      "excerpt": "Fujicolor S is part of the Signature Series, pairing the shared tone curve with a cooler Fujifilm-inspired rendering designed for overcast days and rainy weather.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/fujicolor-s-nikon-recipe/Fujicolor-S.NP3",
+        "name": "Fujicolor-S.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or Cloudy)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A0.50 G0.25 (see notes)"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to 0 EV"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/tomato-fujicolor-s-2000.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/tomato-fujicolor-s-2000.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/fuji-40mm-02-2000.jpg",
+          "width": 675,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/swing-fujicolor-s-2000.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/fuji-40mm-01-2000.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/flowers-fujicolor-s-2000.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/rain-tilt-fujicolor-s-2300.jpg",
+          "width": 1000,
+          "height": 588
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/japan-color-crates-01-2000.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/japan-color-crates-02-2000.jpg",
+          "width": 1000,
+          "height": 658
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/tokyo-rain-fujicolor1-2000.jpg",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-s-nikon-recipe/tokyo-rain-fujicolor3-2000.jpg",
+          "width": 750,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-kodacolor-s",
+      "name": "Kodacolor S",
+      "summary": "Signature 系列的日常主力：统一色调曲线加自然暖意，有柯达胶片式的温暖，直出可用。",
+      "details": [
+        "以 Modern Chrome Std 为基础，借鉴了 Downshift 的一些元素，呈现温暖而自然的色彩。它不是某款胶卷的直接模拟，但整体倾向柯达胶片经典的暖调，因此得名。",
+        "从测试开始，它就成了作者日常拍摄的默认方案。去日本旅行时几乎全程只用它，直出就可靠到可以直接分享，无需后期。",
+        "Signature（S）系列的共同原则：统一的 S 形色调曲线（方便后期，也方便在不同方案甚至彩色和黑白之间切换）、均衡反差和深沉的黑、白平衡不被调色绑架、饱和度自然、红色可信不偏橙也不偏洋红。"
+      ],
+      "tips": [
+        "作者通常用阴天白平衡（或 5900K），晴天的额外暖意很合适；场景更适合中性时换成自然光自动。",
+        "白平衡偏移从 G0.25 开始，再按需微调。",
+        "正常曝光即可，多数情况下亮度足够，不需要过曝；高光细节值得保留时可略微欠曝。",
+        "打开动态 D-Lighting 效果最好，作者通常按环境设为低或标准。新曲线并不保证保住所有暗部细节，极暗处可能需要少量后期。"
+      ],
+      "isMono": false,
+      "seriesSlug": "kodacolor-s-signature-nikon-recipe",
+      "seriesTitle": "Kodacolor S",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/kodacolor-s-signature-nikon-recipe/",
+      "publishedAt": "2026-05-05",
+      "intro": "Signature 系列成员，标准化的色调曲线配合自然暖意与均衡反差，定位是可靠的日常主力方案。",
+      "excerpt": "Part of the Signature series, Kodacolor S combines a standardised tone curve with natural warmth and balanced contrast, built as a reliable everyday recipe.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/kodacolor-s-signature-nikon-recipe/Kodacolor-S.NP3",
+        "name": "Kodacolor-S.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Cloudy (or Natural Light Auto)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A0.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to 0 EV"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/cloudy-kodacolor-4-2200.jpg",
+        "width": 666,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/cloudy-kodacolor-4-2200.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/cloudy-kodacolor-1-2200.jpg",
+          "width": 667,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/cloudy-kodacolor-2-2200.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/kodacolor-s-wide-2300.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/spring-flowers-2200.jpg",
+          "width": 1000,
+          "height": 833
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/shell-colors-2200.jpg",
+          "width": 1000,
+          "height": 772
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/greens-2200.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/blue-sky-2200.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/cloudy-kodacolor-s-reds-1900.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/kodacolor-s-signature-nikon-recipe/cloudy-kodacolor-s4.jpg",
+          "width": 1000,
+          "height": 833
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-onipan-hc",
+      "name": "Onipan HC",
+      "summary": "Onipan 高反差版：高光更亮、暗部更深，更大胆，用一些通用性换冲击力。",
+      "details": [
+        "HC（High Contrast，高反差）和标准版同源，但整体反差更高，主要来自更亮的高光和略深的暗部。",
+        "结果是更大胆的渲染，用一些通用性换来了冲击力。完全兼容 Zf 的黑白拨杆。"
+      ],
+      "tips": [
+        "作者倾向略微过曝；雪景等明亮场景甚至会加到 +1 EV。",
+        "机内颗粒看个人喜好，作者通常用「小、强度 2 或 3」。"
+      ],
+      "isMono": true,
+      "seriesSlug": "onipan-nikon-monochrome-recipe-set",
+      "seriesTitle": "Onipan S",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/onipan-nikon-monochrome-recipe-set/",
+      "publishedAt": "2026-02-21",
+      "intro": "三个版本的黑白方案组，首次引入标准化的 S 形色调曲线，后来成为 Signature 系列的基础。",
+      "excerpt": "A three-variant monochrome set that introduced the standardised S-tone curve, later used as the foundation for the \"Signature\" series.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/onipan-nikon-monochrome-recipe-set/Onipan-HC.NP3",
+        "name": "Onipan-HC.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-hc.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-hc.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/hc-sample-1.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/hc-sample-2.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/sample-hero-hc.jpg",
+          "width": 1000,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-onipan-hc-r",
+      "name": "Onipan HC +R",
+      "summary": "Onipan 高反差加红色滤镜：天空更暗、清晰度更高，更有戏剧感。",
+      "details": [
+        "HC +R（高反差 + 红色滤镜）在高反差版的基础上加入红色滤镜效果和额外的清晰度。",
+        "天空会被压暗，画面更有戏剧性，适合有云的天空和风景。完全兼容 Zf 的黑白拨杆。"
+      ],
+      "tips": [
+        "作者倾向略微过曝，并用曝光补偿控制暗部密度。",
+        "机内颗粒看个人喜好，作者通常用「小、强度 2 或 3」。"
+      ],
+      "isMono": true,
+      "seriesSlug": "onipan-nikon-monochrome-recipe-set",
+      "seriesTitle": "Onipan S",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/onipan-nikon-monochrome-recipe-set/",
+      "publishedAt": "2026-02-21",
+      "intro": "三个版本的黑白方案组，首次引入标准化的 S 形色调曲线，后来成为 Signature 系列的基础。",
+      "excerpt": "A three-variant monochrome set that introduced the standardised S-tone curve, later used as the foundation for the \"Signature\" series.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/onipan-nikon-monochrome-recipe-set/Onipan-HC--R.NP3",
+        "name": "Onipan-HC--R.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-hcr.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-hcr.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-2065hcr.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-2123-hcr.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-1388hcr.jpg",
+          "width": 1000,
+          "height": 800
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/hcr-sample-1.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/hcr-sample-2.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/sample-hero-hc-red.jpg",
+          "width": 1000,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-onipan-std",
+      "name": "Onipan Std",
+      "summary": "Onipan 黑白标准版：黑位略微提起，最通用、最方便后期，Signature 系列曲线的起点。",
+      "details": [
+        "发布了二十多个方案后，作者一直在为一件事苦恼：如何稳定地得到有说服力的暗部深度和浓郁的黑。冬天拍得少，他便研究尼康的色调曲线，想找一条以后都能用作起点的曲线；为了不被色彩和饱和度分心，干脆改做黑白。成果就是 Onipan，这条标准化曲线后来成了 Signature 系列的基础。",
+        "Std（标准）是基础版，也是三个里最通用的。黑位略微提起，最方便后期处理。",
+        "完全兼容 Zf 的黑白拨杆。"
+      ],
+      "tips": [
+        "作者常用 Zf 的黑白拨杆，所以这套方案没有指定白平衡或偏移。",
+        "作者倾向略微过曝，也可以用曝光补偿做创意控制；小幅调整就会明显影响暗部密度和高光层次，标准版尤其如此。",
+        "标准版关闭动态 D-Lighting 效果最好；低反差场景可能偏平，后期调一下白点或黑点即可。",
+        "机内颗粒看个人喜好，作者通常用「小、强度 2 或 3」。"
+      ],
+      "isMono": true,
+      "seriesSlug": "onipan-nikon-monochrome-recipe-set",
+      "seriesTitle": "Onipan S",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/onipan-nikon-monochrome-recipe-set/",
+      "publishedAt": "2026-02-21",
+      "intro": "三个版本的黑白方案组，首次引入标准化的 S 形色调曲线，后来成为 Signature 系列的基础。",
+      "excerpt": "A three-variant monochrome set that introduced the standardised S-tone curve, later used as the foundation for the \"Signature\" series.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/onipan-nikon-monochrome-recipe-set/Onipan-Std.NP3",
+        "name": "Onipan-Std.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-std.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-0646-std.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/std-sample-5.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/std-sample-2.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/std-sample-3.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/std-sample-4.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/std-sample-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/onipan-nikon-monochrome-recipe-set/dsc-2123-std.jpg",
+          "width": 1000,
+          "height": 667
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-pro400h-plus",
+      "name": "PRO400H Plus",
+      "summary": "PRO 400H 的加强版：暗部更深、反差和饱和度更高，更现代，适合以色彩为主的画面。",
+      "details": [
+        "和标准版同源，但更有冲击力：暗部更深，反差和饱和度都略高，观感更现代，更适合以色彩为主角的画面。",
+        "作者在测试中发现不同的拍摄风格和光线需要至少两个选择，所以最终做成了标准版和 Plus 版两个变体。"
+      ],
+      "tips": [
+        "多数情况下用中性或比相机估计的略冷的白平衡效果最好，例如阴天时选「晴天」白平衡。",
+        "肤色偏黄（或偏绿）时，把白平衡往洋红方向移 M0.25 或 M0.50。"
+      ],
+      "isMono": false,
+      "seriesSlug": "fujicolor-pro-400h-nikon-recipe",
+      "seriesTitle": "Fujicolor PRO 400H",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/fujicolor-pro-400h-nikon-recipe/",
+      "publishedAt": "2025-11-12",
+      "intro": "灵感来自富士 PRO 400H 负片的均衡方案：柔和反差、自然肤色、冷色有层次，非常适合阴天和雨天。",
+      "excerpt": "Inspired by Fujicolor PRO 400H, this balanced recipe brings soft contrast, natural skin tones, and depth to cool hues, making it a great match for overcast and rainy days.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/fujicolor-pro-400h-nikon-recipe/PRO400H-Plus.NP3",
+        "name": "PRO400H-Plus.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or Auto A0)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "B0.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low"
+        },
+        {
+          "label": "EV compensation",
+          "value": "+1/3 and up"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-3.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-3.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-5.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-2.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-6.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-1.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-plus-nikon-recipe-sample-4.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/pro400h-plus.jpg",
+          "width": 666,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-pro400h-std",
+      "name": "PRO400H Std",
+      "summary": "模仿富士 PRO 400H 负片的标准版：暗部提亮、反差和饱和度更柔和，适合阴雨天。",
+      "details": [
+        "富士 PRO 400H 是已停产的专业彩色负片，主打婚礼、时尚和生活方式摄影，以真实的色彩和出色的肤色还原著称。作者几经推倒重来、迭代五十多次才完成这个方案。",
+        "设计原则：冷色调要平衡，但不把蓝色硬塞进中间调；环境缺少暖意时肤色依然自然；能和 Superia Premium 400 方案互补。网上的 400H 扫描差异很大，作者选择了不带明显洋红偏色的平衡版本，并以尼康「丰富色调人像」为参照，避免整体过冷。",
+        "标准版观感更自然：暗部提亮，反差和饱和度更柔和，配合机内颗粒很合适，略微过曝时会更「通透」。缺点是有些场景会显得偏平，不过后期稍作调整就能解决。"
+      ],
+      "tips": [
+        "多数情况下用中性或比相机估计的略冷的白平衡效果最好，例如阴天时选「晴天」白平衡。",
+        "肤色偏黄（或偏绿）时，把白平衡往洋红方向移 M0.25 或 M0.50。",
+        "想重现原版胶片的通透感，可以加柔光镜并略微过曝。"
+      ],
+      "isMono": false,
+      "seriesSlug": "fujicolor-pro-400h-nikon-recipe",
+      "seriesTitle": "Fujicolor PRO 400H",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/fujicolor-pro-400h-nikon-recipe/",
+      "publishedAt": "2025-11-12",
+      "intro": "灵感来自富士 PRO 400H 负片的均衡方案：柔和反差、自然肤色、冷色有层次，非常适合阴天和雨天。",
+      "excerpt": "Inspired by Fujicolor PRO 400H, this balanced recipe brings soft contrast, natural skin tones, and depth to cool hues, making it a great match for overcast and rainy days.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/fujicolor-pro-400h-nikon-recipe/PRO400H-Std.NP3",
+        "name": "PRO400H-Std.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or Auto A0)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "B0.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low"
+        },
+        {
+          "label": "EV compensation",
+          "value": "+1/3 and up"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-4.jpg",
+        "width": 675,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-4.jpg",
+          "width": 675,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-3.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-1.jpg",
+          "width": 675,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-2.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-5.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-13-copy.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-16.jpg",
+          "width": 1000,
+          "height": 800
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-15.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-11.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/fujicolor-pro-400h-nikon-recipe/fujicolor-pro400h-standard-nikon-recipe-sample-12.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-hawthorn",
+      "name": "Hawthorn",
+      "summary": "为北欧十月的阴天而做：土色调、柔和暖意，宜欠曝，适合安静怀旧的秋景。",
+      "details": [
+        "为北欧十月的柔光而做，擅长用土色调拍出情绪化的场景，呈现秋天安静的氛围。作者想要一个比之前试过的方案更「风格化」的观感——不算独特，但正是他眼中的秋天：安静，有点怀旧。",
+        "名字来自山楂（Hawthorn），这种带刺的灌木在秋天给北方的风景挂满红色果实，是这个季节安静的象征。",
+        "为了保持观感一致，用了固定白平衡（Zf 的自动白平衡往往比想要的更中性）。略微欠曝时氛围最好，明亮的白色会变成奶油般的高光，所以最适合散射光——阴天、多云最理想。影调和 Modern Chrome Std 相近但更柔和；饱和度和 Downshift 一样克制，只是暖调因调色和固定白平衡而更明显。实际效果偏橄榄绿多于棕色。"
+      ],
+      "tips": [
+        "略微欠曝（至少 -1/3 EV），或在后期调整曝光和亮度。",
+        "如果觉得橄榄绿太重，把白平衡偏移设为 G0.00。",
+        "想要更中性的白平衡，或暖调不适合场景时，换成「白色荧光灯（DW）」——它和 DY 在同一个子菜单里，切换方便。",
+        "这是为特定条件设计的方案，拍肤色、强光或晴天可能表现一般。",
+        "作者在原版 NP3 文件名里加了「(DY)」，提醒使用时记得改白平衡。日落后的夜景也意外地好看，不用改白平衡。"
+      ],
+      "isMono": false,
+      "seriesSlug": "hawthorn-nikon-recipe",
+      "seriesTitle": "Hawthorn",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/hawthorn-nikon-recipe/",
+      "publishedAt": "2025-10-07",
+      "intro": "为阴沉秋日打造的方案，用土色调和柔和的暖意营造平静、怀旧的氛围。",
+      "excerpt": "Hawthorn is a Nikon recipe built for overcast autumn days. It brings a calm, nostalgic tone through earthy colours and soft warmth.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/hawthorn-nikon-recipe/Hawthorn.NP3",
+        "name": "Hawthorn.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Daylight Fluorescent (DY)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "B1.5 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Low (or Auto)"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1 to -1/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-2.jpg",
+        "width": 666,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-2.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-3.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-5.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-nikon-fall-recipe-sample-637.jpg",
+          "width": 799,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-nikon-fall-recipe-sample-639.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-nikon-fall-recipe-sample-640.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-nikon-fall-recipe-sample-638.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-nikon-fall-recipe-sample-632.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-nikon-fall-recipe-sample-622.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-juniper",
+      "name": "Juniper",
+      "summary": "Hawthorn 的冷色姐妹款：同样的情绪和欠曝质感，中性色更自然，绿色更像松针。",
+      "details": [
+        "作者想要一个更冷的 Hawthorn 搭档，于是有了 Juniper（杜松）。它保留了同样的情绪和欠曝观感，但收起了秋天的暖意。",
+        "两者的区别：Hawthorn 更暖、更有季节感——灰色偏棕，高光带淡淡的琥珀色，绿色偏橄榄；Juniper 则转向更冷、更干净的色调——中性色更接近真实，暗部偏蓝绿，绿色更像松针而不是橄榄。其余设置两者完全相同。"
+      ],
+      "tips": [
+        "拍摄设置可参考 Hawthorn：散射光、略微欠曝。"
+      ],
+      "isMono": false,
+      "seriesSlug": "hawthorn-nikon-recipe",
+      "seriesTitle": "Hawthorn",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/hawthorn-nikon-recipe/",
+      "publishedAt": "2025-10-07",
+      "intro": "为阴沉秋日打造的方案，用土色调和柔和的暖意营造平静、怀旧的氛围。",
+      "excerpt": "Hawthorn is a Nikon recipe built for overcast autumn days. It brings a calm, nostalgic tone through earthy colours and soft warmth.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/hawthorn-nikon-recipe/Juniper.NP3",
+        "name": "Juniper.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/juniper-2.jpg",
+        "width": 666,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/juniper-2.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-2.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/juniper-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/juniper-3.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-3.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/juniper-5.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/hawthorn-nikon-recipe/hawthorn-5.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-versa-negative-std",
+      "name": "Versa Negative Std",
+      "summary": "大致参考理光 GR 的负片模式，橙色倾向更少，像收敛版的 Superia Premium 400。",
+      "details": [
+        "Versa 400 的三个方案共享同一套影调基础，可以互换；改动细微，个性主要集中在暗部。",
+        "Versa Negative 大致参考理光的负片模拟，但橙色倾向更少。可以把它看作作者早先 Superia Premium 400 方案的收敛版。"
+      ],
+      "tips": [
+        "调色很少，任何白平衡都可以；用白平衡和偏移控制色调或中和偏色。",
+        "高反差场景可把动态 D-Lighting 设为标准或高来拉回暗部（用柔光镜时记得关掉）。"
+      ],
+      "isMono": false,
+      "seriesSlug": "versa-400-nikon-recipe-set",
+      "seriesTitle": "Versa 400",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/versa-400-nikon-recipe-set/",
+      "publishedAt": "2025-09-22",
+      "intro": "Versa 400 包含正片、负片、复古三个方案，各自处理色彩的方式不同，但共享同一套影调基础。",
+      "excerpt": "Versa 400 combines three Nikon recipes: Positive, Negative, and Retro. Each one treats colour differently, but they all share the same tonal foundation.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/versa-400-nikon-recipe-set/Versa-Negative-Std-1.NP3",
+        "name": "Versa-Negative-Std-1.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Any"
+        },
+        {
+          "label": "WB Shift",
+          "value": "Any (usually A1.5)"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Auto"
+        },
+        {
+          "label": "EV compensation",
+          "value": "Expose normally"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/555n.jpg",
+        "width": 1000,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/555n.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/591n.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/578n.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/566n.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/571n.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/580n.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/599n.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/573n.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-versa-positive-std",
+      "name": "Versa Positive Std",
+      "summary": "灵感来自理光 GR 的正片模式，是作者唯一让蓝色充分表现的方案。",
+      "details": [
+        "Versa 400 意为「多用途」：三个追求平衡而非个性的方案。正片、负片、复古处理色彩的方式不同，但共享同一套影调基础，可以互换而不破坏一致性。改动刻意保持细微，中间调调色很少，个性主要集中在暗部，适合日常使用，尤其适合愿意做点快速后期的人。",
+        "Versa Positive 灵感来自理光的正片模拟，针对尼康的渲染做了调整。尽管作者自己偏爱低饱和的蓝色，这仍是他目前唯一一个让蓝色充分表现的方案。"
+      ],
+      "tips": [
+        "调色很少，任何白平衡都可以；用白平衡和偏移控制色调或中和偏色。",
+        "高反差场景可把动态 D-Lighting 设为标准或高来拉回暗部（用柔光镜时记得关掉）。",
+        "作者尽量照顾了不同肤色的自然表现，但拍人像仍会优先选尼康的「丰富色调人像」。"
+      ],
+      "isMono": false,
+      "seriesSlug": "versa-400-nikon-recipe-set",
+      "seriesTitle": "Versa 400",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/versa-400-nikon-recipe-set/",
+      "publishedAt": "2025-09-22",
+      "intro": "Versa 400 包含正片、负片、复古三个方案，各自处理色彩的方式不同，但共享同一套影调基础。",
+      "excerpt": "Versa 400 combines three Nikon recipes: Positive, Negative, and Retro. Each one treats colour differently, but they all share the same tonal foundation.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/versa-400-nikon-recipe-set/Versa-Positive-Std-1.NP3",
+        "name": "Versa-Positive-Std-1.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Any"
+        },
+        {
+          "label": "WB Shift",
+          "value": "Any (usually A1.5)"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Auto"
+        },
+        {
+          "label": "EV compensation",
+          "value": "Expose normally"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/556p.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/556p.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/570p.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/595pos.jpg",
+          "width": 1000,
+          "height": 666
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/563p.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/598p.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/574p.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/587p.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/579p.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-versa-retro-std",
+      "name": "Versa Retro Std",
+      "summary": "Versa 400 的原创复古版：主要压低冷色饱和度，加一点暖意，更有年代感。",
+      "details": [
+        "Versa 400 的三个方案共享同一套影调基础，可以互换；改动细微，个性主要集中在暗部。",
+        "Versa Retro 是为补全套装而做的原创方案，主要通过降低冷色的饱和度，再加一点暖意，带来更有年代感的观感。"
+      ],
+      "tips": [
+        "调色很少，任何白平衡都可以；用白平衡和偏移控制色调或中和偏色。",
+        "高反差场景可把动态 D-Lighting 设为标准或高来拉回暗部（用柔光镜时记得关掉）。"
+      ],
+      "isMono": false,
+      "seriesSlug": "versa-400-nikon-recipe-set",
+      "seriesTitle": "Versa 400",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/versa-400-nikon-recipe-set/",
+      "publishedAt": "2025-09-22",
+      "intro": "Versa 400 包含正片、负片、复古三个方案，各自处理色彩的方式不同，但共享同一套影调基础。",
+      "excerpt": "Versa 400 combines three Nikon recipes: Positive, Negative, and Retro. Each one treats colour differently, but they all share the same tonal foundation.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/versa-400-nikon-recipe-set/Versa-Retro-Std.NP3",
+        "name": "Versa-Retro-Std.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Any"
+        },
+        {
+          "label": "WB Shift",
+          "value": "Any (usually A1.5)"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Auto"
+        },
+        {
+          "label": "EV compensation",
+          "value": "Expose normally"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/575r.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/575r.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/586r.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/561r.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/562r.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/569r.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/576r.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/versa-400-nikon-recipe-set/557r.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-downshift",
+      "name": "Downshift",
+      "summary": "为哥本哈根老爷车赛而做，带着夏末的暖光，反差柔和、白色奶油感，日常也好用。",
+      "details": [
+        "为每年一度的哥本哈根老爷车大奖赛而做。虽然一开始没考虑通用性，但它在赛道之外同样能带出夏末的暖光。",
+        "整体温暖、怀旧，反差柔和，白色像奶油一样。色彩偏暖但保持平衡：红色深沉，黄色带金色暖意，绿色被柔化成低饱和的橄榄色。由于偏暖，天空里的蓝色会略微偏青，但拍在车身等物体上依然自然。",
+        "名字有双重含义：在赛道上，它指入弯前降挡——控制优先于速度；在赛道外，它是一种邀请：放慢节奏，更用心地拍日常。"
+      ],
+      "tips": [
+        "作者偏好温暖但自然的观感，不过它配更暖的白平衡也很稳（搭配阴天白平衡效果不错）。",
+        "清晰度设为 -0.75，让追焦摇拍的背景更顺滑，也让生活照稍显柔和。",
+        "使用柔光镜时关闭动态 D-Lighting，避免高反差场景出现光晕。",
+        "最适合自然光，加不加偏振镜都可以；室内人造光下用自动 A2 白平衡比较自然。"
+      ],
+      "isMono": false,
+      "seriesSlug": "downshift-nikon-recipe",
+      "seriesTitle": "Downshift",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/downshift-nikon-recipe/",
+      "publishedAt": "2025-08-18",
+      "intro": "最初为本地的老爷车大奖赛而做，带着夏末的暖光，在赛道之外也同样好用。",
+      "excerpt": "Originally created for the local Grand Prix, Downshift carries a warm, late-summer glow that adapts easily beyond the racetrack.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/downshift-nikon-recipe/Downshift.NP3",
+        "name": "Downshift.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A2.5"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Auto"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-2/3 to +2/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/downshift-nikon-recipe/dsc-3792-1.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/dsc-3792-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/dsc-3285.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/dsc-2920.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/dsc-3175.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/img-9131-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/img-9133-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/img-9134-3.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/img-9121-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/img-9142-1-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/downshift-nikon-recipe/img-9123-1.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-lux-b-w-hc",
+      "name": "LUX B&W HC",
+      "summary": "基于尼康深色调单色的高反差黑白，可直接配合 Zf 的黑白拨杆使用。",
+      "details": [
+        "高反差黑白，无需多言。这是一个干脆利落的方案，以尼康的「深色调单色」为基础，用自定义色调曲线放大反差。",
+        "一大优点是能直接配合 Zf 的黑白拨杆/模式使用。"
+      ],
+      "tips": [
+        "作者通常关闭动态 D-Lighting，以保留深沉的暗部，把高反差效果发挥到最大。"
+      ],
+      "isMono": true,
+      "seriesSlug": "lux-nikon-recipe-set",
+      "seriesTitle": "LUX",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/lux-nikon-recipe-set/",
+      "publishedAt": "2025-07-16",
+      "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
+      "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-B-W-HC.NP3",
+        "name": "LUX-B-W-HC.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-1.jpg",
+        "width": 1000,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-1.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-8.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-2.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-11.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-13.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-10.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-9.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-7.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-bwhc-5.jpg",
+          "width": 666,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-lux-brass",
+      "name": "LUX Brass",
+      "summary": "仿徕卡 Leica Brass：中间调和高光偏暖，阴影带洋红，偏复古数码而非胶片。",
+      "details": [
+        "给中间调和高光加入明显的暖意，阴影则带上可见的洋红色。让画面有些个性但又不过分风格化，更接近复古数码的观感，而不是胶片模拟。"
+      ],
+      "tips": [
+        "想进一步放大它的特点，可以把白平衡往暖的方向移一点，比如 A1.50、M0.25，多数场景都适用。"
+      ],
+      "isMono": false,
+      "seriesSlug": "lux-nikon-recipe-set",
+      "seriesTitle": "LUX",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/lux-nikon-recipe-set/",
+      "publishedAt": "2025-07-16",
+      "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
+      "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-Brass.NP3",
+        "name": "LUX-Brass.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-3.jpg",
+        "width": 1000,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-3.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-4.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-5.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-8.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-7.jpg",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-brass-2.jpg",
+          "width": 1000,
+          "height": 750
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-lux-chrome",
+      "name": "LUX Chrome",
+      "summary": "仿徕卡 Leica Chrome：饱和度略降、反差柔和、阴影提亮，套装里最百搭。",
+      "details": [
+        "作者用 iPhone 上的徕卡相机 App（Leica LUX）试遍了徕卡的签名风格，又想到 Nikon Zf 和部分徕卡机型用的都是索尼传感器，于是想看看 Leica Looks 能否移植到尼康上。由于尼康本身色彩偏写实，这套方案整体比原版更柔和、没那么冲。",
+        "Chrome 风格追求克制：饱和度略降、反差柔和、阴影提亮，保留自然观感，是这套里最百搭的一个。适合颜色不是主角的场景，作者常用它来表现平静或静止的感觉。"
+      ],
+      "tips": [
+        "绿色（尤其是树叶）有时会偏暖，在混合光或自然光下用更中性的白平衡有助于保持平衡。"
+      ],
+      "isMono": false,
+      "seriesSlug": "lux-nikon-recipe-set",
+      "seriesTitle": "LUX",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/lux-nikon-recipe-set/",
+      "publishedAt": "2025-07-16",
+      "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
+      "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-Chrome.NP3",
+        "name": "LUX-Chrome.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-7.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-7.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-5.jpg",
+          "width": 799,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-4.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-10.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-6.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-9.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-3.jpg",
+          "width": 775,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-2.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-chrome-8.jpg",
+          "width": 1000,
+          "height": 750
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-lux-eternal",
+      "name": "LUX Eternal",
+      "summary": "仿徕卡 Leica Eternal：套装里最大胆的一个，深黑、浓红、鲜绿，阴影带群青洋红。",
+      "details": [
+        "这是套装里最大胆的方案，大幅推高饱和度和反差，带来深沉的黑、浓郁的红和鲜艳的绿。",
+        "阴影里的群青-洋红色调撑起了整个观感，让画面很有存在感。"
+      ],
+      "tips": [
+        "略微过曝或打开动态 D-Lighting 时，效果会减弱。"
+      ],
+      "isMono": false,
+      "seriesSlug": "lux-nikon-recipe-set",
+      "seriesTitle": "LUX",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/lux-nikon-recipe-set/",
+      "publishedAt": "2025-07-16",
+      "intro": "LUX 是一组受徕卡 Leica Looks 启发的尼康 JPEG 方案，用尼康的色彩引擎和处理工具重新诠释。",
+      "excerpt": "LUX is a set of Nikon JPEG recipes inspired by Leica Looks, reinterpreted through Nikon’s color engine and processing tools.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/lux-nikon-recipe-set/LUX-Eternal.NP3",
+        "name": "LUX-Eternal.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-2.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-2.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-20.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-9.jpg",
+          "width": 667,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-4.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-3.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-6.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/lux-nikon-recipe-set/leica-eternal-5.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-agfa-optima",
+      "name": "Agfa Optima",
+      "summary": "灵感来自 Agfa Optima 200，饱和度与反差适中，带一点胶片褪色，最百搭。",
+      "details": [
+        "以 Optima 200 胶卷为灵感，设计目标就是「百搭」：适中的饱和度和反差，加上一层若有若无的胶片褪色感。",
+        "整体略偏高调（high-key），在强烈阳光下建议稍微欠曝，保住高光细节。"
+      ],
+      "tips": [
+        "打开动态 D-Lighting 可以拉回暗部，但整体反差会略降。",
+        "这套方案都不靠白平衡调色，白平衡和偏移可以按喜好和环境自由设置；作者习惯用 A1.5 M0.25 的暖色偏移，但文中样片都是默认的自然光自动、零偏移拍的。"
+      ],
+      "isMono": false,
+      "seriesSlug": "agfa-legacy-nikon-recipe-set",
+      "seriesTitle": "Agfa Legacy",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/agfa-legacy-nikon-recipe-set/",
+      "publishedAt": "2025-07-02",
+      "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
+      "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-Optima-4.NP3",
+        "name": "Agfa-Optima-4.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/262-1.jpg",
+        "width": 666,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/262-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/267.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/282-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/310-1.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/258-1.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/285-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/274.jpg",
+          "width": 799,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/265-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/291-1.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/271-1.jpg",
+          "width": 1000,
+          "height": 667
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-agfa-rsx-ii",
+      "name": "Agfa RSX II",
+      "summary": "模仿 Agfa 专业级 RSX II 反转片，偏冷但中性，反差利落，适合建筑和工业场景。",
+      "details": [
+        "灵感来自 Agfa 的专业反转片系列，定位是均衡的日常方案，色彩略偏冷但保持中性。",
+        "为了模仿反转片的特性，宽容度刻意收窄，反差更利落，锐度也更高。作者实拍发现它拍建筑细节和工业场景尤其出色。"
+      ],
+      "tips": [
+        "略微欠曝效果最好，配合动态 D-Lighting 拉回暗部。",
+        "这套方案都不靠白平衡调色，白平衡和偏移可以按喜好和环境自由设置；作者习惯用 A1.5 M0.25 的暖色偏移，但文中样片都是默认的自然光自动、零偏移拍的。"
+      ],
+      "isMono": false,
+      "seriesSlug": "agfa-legacy-nikon-recipe-set",
+      "seriesTitle": "Agfa Legacy",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/agfa-legacy-nikon-recipe-set/",
+      "publishedAt": "2025-07-02",
+      "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
+      "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-RSX-II-1.NP3",
+        "name": "Agfa-RSX-II-1.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/284.jpg",
+        "width": 1000,
+        "height": 667
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/284.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/270.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/290.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/309.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/289.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/312.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/286.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/292-1.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/297.jpg",
+          "width": 1000,
+          "height": 675
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/268.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-agfa-ultra",
+      "name": "Agfa Ultra",
+      "summary": "向 Agfa 最鲜艳的胶卷致敬，把饱和度推到不溢色的极限。",
+      "details": [
+        "灵感来自 Agfa 色彩最浓烈的胶卷之一，目标是把饱和度推到极限，同时不出现溢色。",
+        "可以想见，它不适合拍人像肤色——这一点倒和原版胶卷一样。"
+      ],
+      "tips": [
+        "欠曝时会显得过饱和，最好正常曝光甚至略微过曝。",
+        "这套方案都不靠白平衡调色，白平衡和偏移可以按喜好和环境自由设置；作者习惯用 A1.5 M0.25 的暖色偏移，但文中样片都是默认的自然光自动、零偏移拍的。"
+      ],
+      "isMono": false,
+      "seriesSlug": "agfa-legacy-nikon-recipe-set",
+      "seriesTitle": "Agfa Legacy",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/agfa-legacy-nikon-recipe-set/",
+      "publishedAt": "2025-07-02",
+      "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
+      "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-Ultra.NP3",
+        "name": "Agfa-Ultra.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/281.jpg",
+        "width": 1000,
+        "height": 667
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/281.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/301.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/256.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/283.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/276.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/313.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/308.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/288.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/314.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/294.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-agfa-xps-160",
+      "name": "Agfa XPS 160",
+      "summary": "模仿 Agfacolor Portrait XPS 160 老照片，色调更柔和偏冷，有老式彩色负片的味道。",
+      "details": [
+        "以 Agfacolor Portrait XPS 160 拍摄的老照片为参考，色调更柔和、更偏冷，带着老式彩色负片的气质。",
+        "虽然也能拍人像，但作者表示平时更会选尼康自带的「丰富色调人像」；只有在寒冷的雨天，冷色调更应景时才会用它。"
+      ],
+      "tips": [
+        "这套方案都不靠白平衡调色，白平衡和偏移可以按喜好和环境自由设置；作者习惯用 A1.5 M0.25 的暖色偏移，但文中样片都是默认的自然光自动、零偏移拍的。"
+      ],
+      "isMono": false,
+      "seriesSlug": "agfa-legacy-nikon-recipe-set",
+      "seriesTitle": "Agfa Legacy",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/agfa-legacy-nikon-recipe-set/",
+      "publishedAt": "2025-07-02",
+      "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
+      "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfa-XPS-160-4.NP3",
+        "name": "Agfa-XPS-160-4.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/255-1.jpg",
+        "width": 666,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/255-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/264-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/261.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/254.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/269.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/260.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/257.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/263.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/278.jpg",
+          "width": 1000,
+          "height": 667
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-agfachrome-expired",
+      "name": "Agfachrome Expired",
+      "summary": "模仿过期 Agfachrome 反转片，但把洋红偏色收住，更像日出日落时的暖色。",
+      "details": [
+        "全名其实应该叫「过期 Agfachrome 幻灯片」，参考的是用过期的 Agfachrome 100 RS、RSX II、CT100 等反转片拍出的照片。",
+        "保存不当的过期反转片常常整张偏洋红，作者没有照搬，而是调成更平衡、更温暖的配色，让人联想到日出或日落时分拍的照片。"
+      ],
+      "tips": [
+        "这套方案都不靠白平衡调色，白平衡和偏移可以按喜好和环境自由设置；作者习惯用 A1.5 M0.25 的暖色偏移，但文中样片都是默认的自然光自动、零偏移拍的。"
+      ],
+      "isMono": false,
+      "seriesSlug": "agfa-legacy-nikon-recipe-set",
+      "seriesTitle": "Agfa Legacy",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/agfa-legacy-nikon-recipe-set/",
+      "publishedAt": "2025-07-02",
+      "intro": "Agfa Legacy 是五个尼康 JPEG 方案的合集，灵感来自经典 Agfa 胶卷，各自在影调、饱和度和反差上有不同取向。",
+      "excerpt": "Agfa Legacy is a set of five Nikon JPEG recipes, each offering a distinct approach to tone, saturation, and contrast inspired by classic Agfa film stocks.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/agfa-legacy-nikon-recipe-set/Agfachrome-Expired.NP3",
+        "name": "Agfachrome-Expired.NP3",
+        "size": 1012
+      },
+      "settings": [],
+      "cover": {
+        "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/298.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/298.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/277.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/266.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/296.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/299.jpg",
+          "width": 1000,
+          "height": 999
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/275.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/279.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/295.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/agfa-legacy-nikon-recipe-set/293.jpg",
+          "width": 1000,
+          "height": 667
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-cinematic-film-250d",
+      "name": "Cinematic Film 250D",
+      "summary": "以柯达 Vision3 250D 电影负片为参考，柔和反差、自然色彩，为自然光设计。",
+      "details": [
+        "作者在富士系统上最喜欢的胶片模拟是 Eterna，不是因为颜色，而是因为它反差柔和、JPEG 后期空间大。换到尼康后很怀念这种灵活性，于是做了这个方案：既方便后期，又有足够个性，直出也好看。",
+        "一开始试过尼康自带的「中性」，结果还行但缺少味道。于是以现代电影里最流行的日光型胶片柯达 Vision3 250D 为参考，最终把尼康的中性渲染、250D 的温暖柔和，以及作者自己最常做的 JPEG 调整揉在了一起。",
+        "注意它并不追求数码「电影感」常见的青橙色调，重点是氛围，以及一个可以在后期继续打磨的自然底子。"
+      ],
+      "tips": [],
+      "isMono": false,
+      "seriesSlug": "cinematic-film-250d-nikon-recipe",
+      "seriesTitle": "Cinematic Film 250D",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/cinematic-film-250d-nikon-recipe/",
+      "publishedAt": "2025-06-05",
+      "intro": "为自然光打造的胶片模拟方案，柔和反差加自然色彩，是拍出电影感 JPEG 的灵活底子，几乎不用后期。",
+      "excerpt": "Cinematic Film 250D is a Nikon film simulation recipe built for natural light. It blends soft contrast with natural colors, offering a flexible base for cinematic-looking JPEGs with minimal editing.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/cinematic-film-250d-nikon-recipe/Cinematic-Film-250D-1.NP3",
+        "name": "Cinematic-Film-250D-1.NP3",
+        "size": 1012
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Day White Fluorescent (DW)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A3.0 M0.75"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Auto"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to +2/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/dsc-3793.jpg",
+        "width": 1000,
+        "height": 562
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/dsc-3793.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/129.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/128.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/130.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/135.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/131.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/127.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/137.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/133.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/cinematic-film-250d-nikon-recipe/148.jpg",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-modern-chrome-hi",
+      "name": "Modern Chrome Hi",
+      "summary": "Modern Chrome 高饱和版：色调更深、色彩更浓，暗部细节更多，适合强光高反差。",
+      "details": [
+        "Modern Chrome 是作者对「尼康会有什么样的 Chrome 模拟」的回答：比尼康标准输出略暖、饱和度更低，绿色和蓝色明显压低，像经典彩色胶片一样干净、怀旧。",
+        "Hi 版色调更深、色彩更浓，暗部细节更多，在强光或高反差光线下尤其好用。"
+      ],
+      "tips": [],
+      "isMono": false,
+      "seriesSlug": "modern-chrome-nikon-recipe-set",
+      "seriesTitle": "Modern Chrome",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/modern-chrome-nikon-recipe-set/",
+      "publishedAt": "2025-05-16",
+      "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
+      "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Chrome-Hi.NP3",
+        "name": "Modern-Chrome-Hi.NP3",
+        "size": 426
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or any)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A1.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to +2/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-005.jpg",
+        "width": 750,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-005.jpg",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-006.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-008.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-010.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-009.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-019.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-030.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-021-2.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/hi-018.jpg",
+          "width": 666,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-modern-chrome-lo",
+      "name": "Modern Chrome Lo",
+      "summary": "Modern Chrome 低饱和版：影调柔和，适合情绪化场景或平淡的阴天光线。",
+      "details": [
+        "Modern Chrome 是作者对「尼康会有什么样的 Chrome 模拟」的回答。最初想往 Kodachrome 的配色靠，最终结果更中性、更现代：多数色调比尼康标准输出略暖、饱和度更低，绿色和蓝色明显压低，类似经典彩色胶片。作者特别说明它不是为了在尼康上复刻富士 Classic Chrome，只是难免有相似之处。",
+        "基础来自尼康自带的「丰富色调人像」和创意优化校准里的「沉稳（Somber）」，用 Flexible Color 滑块而不是曲线调整，并用调色而非白平衡在中间调加入淡淡的琥珀色暖意。",
+        "Lo 版低饱和、影调柔和，适合情绪化的场景或平淡的阴天光线。"
+      ],
+      "tips": [
+        "Lo 版容易压死暗部；不想要这种效果时换成 Std 或 Hi，或把动态 D-Lighting 设为标准或高。"
+      ],
+      "isMono": false,
+      "seriesSlug": "modern-chrome-nikon-recipe-set",
+      "seriesTitle": "Modern Chrome",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/modern-chrome-nikon-recipe-set/",
+      "publishedAt": "2025-05-16",
+      "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
+      "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Chrome-Lo.NP3",
+        "name": "Modern-Chrome-Lo.NP3",
+        "size": 426
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or any)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A1.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to +2/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/modern-chrome-lo-1.jpg",
+        "width": 1000,
+        "height": 563
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/modern-chrome-lo-1.jpg",
+          "width": 1000,
+          "height": 563
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/lo-011.jpg",
+          "width": 1000,
+          "height": 562
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/lo-024.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/lo-023.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/lo-029.jpg",
+          "width": 767,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/lo-028.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/lo-016.jpg",
+          "width": 666,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-modern-chrome-std",
+      "name": "Modern Chrome Std",
+      "summary": "Modern Chrome 标准版：均衡的日常观感，自然暖意，饱和度适中。",
+      "details": [
+        "Modern Chrome 是作者对「尼康会有什么样的 Chrome 模拟」的回答：比尼康标准输出略暖、饱和度更低，绿色和蓝色明显压低，像经典彩色胶片一样干净、怀旧。",
+        "Std 版是均衡的日常观感，自然的暖意配适中的饱和度，三个变体里最适合作为日常默认。"
+      ],
+      "tips": [],
+      "isMono": false,
+      "seriesSlug": "modern-chrome-nikon-recipe-set",
+      "seriesTitle": "Modern Chrome",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/modern-chrome-nikon-recipe-set/",
+      "publishedAt": "2025-05-16",
+      "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
+      "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Chrome-Std.NP3",
+        "name": "Modern-Chrome-Std.NP3",
+        "size": 426
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or any)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A1.50 G0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to +2/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/modern-chrome-std-01.jpg",
+        "width": 800,
+        "height": 1000
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/modern-chrome-std-01.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/modern-chrome-std-03.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/std-014.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/std-013.jpg",
+          "width": 793,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/std-012.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/std-027.jpg",
+          "width": 1000,
+          "height": 655
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/std-026.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/std-017.jpg",
+          "width": 666,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-modern-kodachrome",
+      "name": "Modern-Kodachrome",
+      "summary": "回到 Kodachrome 的初衷：在 Modern Chrome Hi 上重新调色，更浓烈，默认偏冷偏中性。",
+      "details": [
+        "Modern Chrome 系列最初的灵感是 Kodachrome 幻灯片的配色，后来转向了更贴近尼康现代渲染的方向。Modern Kodachrome 是对那个初衷的回归。",
+        "它是 Modern Chrome Hi 的修订版，调色和 HSL 数值都不同，更有冲击力；默认偏冷、偏中性，用更暖的白平衡可以抵消。"
+      ],
+      "tips": [
+        "推荐白平衡偏移为 A4.0 M0.25（见下方设置）。"
+      ],
+      "isMono": false,
+      "seriesSlug": "modern-chrome-nikon-recipe-set",
+      "seriesTitle": "Modern Chrome",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/modern-chrome-nikon-recipe-set/",
+      "publishedAt": "2025-05-16",
+      "intro": "Modern Chrome 是包含四个变体的方案组，每个都以不同方式呈现干净、怀旧的色调。",
+      "excerpt": "Modern Chrome is a Nikon film simulation recipe set composed of four variations, each offering a distinct take on a clean, nostalgic color palette.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/modern-chrome-nikon-recipe-set/Modern-Kodachrome.NP3",
+        "name": "Modern-Kodachrome.NP3",
+        "size": 426
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Natural Light Auto (or any)"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A4.0 M0.25"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low / Normal"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-1/3 to +2/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/083.jpg",
+        "width": 1000,
+        "height": 998
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/083.jpg",
+          "width": 1000,
+          "height": 998
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/101.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/085.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/084.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/091.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/100.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/089.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/086.jpg",
+          "width": 799,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/modern-chrome-nikon-recipe-set/102.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "serbanjpg-superia-premium-400",
+      "name": "Superia Premium 400",
+      "summary": "模仿只在日本销售的富士 Superia Premium 400：反差较高、绿色深而偏冷、红色鲜艳。",
+      "details": [
+        "作者一直着迷于富士 Superia 系列胶卷的色彩。研究时发现了一款从没听说过的胶卷：Superia Premium 400——它只在日本销售，定位是比 Superia X-Tra 400 更精致的版本，专为更好地还原亚洲人肤色而设计。",
+        "经过无数次调整和实拍测试，最终版本相当好地抓住了这款胶卷的特点：反差较高，绿色深沉略偏冷，红色鲜艳，暗部带一点绿色。",
+        "为了通用性做了一些取舍：没有用固定白平衡，所以自动白平衡下蓝色有时会偏青太多（作者喜欢它拍出的天空，所以没改）；原版胶卷高光里的淡淡洋红也去掉了，因为实拍效果不稳定。"
+      ],
+      "tips": [],
+      "isMono": false,
+      "seriesSlug": "superia-premium-400-nikon-recipe",
+      "seriesTitle": "Superia Premium 400",
+      "author": "Mihai Șerban",
+      "sourceUrl": "https://www.serbanjpg.com/superia-premium-400-nikon-recipe/",
+      "publishedAt": "2025-05-03",
+      "intro": "灵感来自富士 Superia Premium 400，借助 Flexible Color 为数码照片带来经典负片观感。",
+      "excerpt": "Inspired by Fujifilm’s Superia Premium 400, this Nikon film simulation recipe uses Flexible Color to bring a classic negative look to your digital photos.",
+      "file": {
+        "url": "/third-party/serbanjpg/files/superia-premium-400-nikon-recipe/Superia-Premium-400.NP3",
+        "name": "Superia-Premium-400.NP3",
+        "size": 1014
+      },
+      "settings": [
+        {
+          "label": "White Balance",
+          "value": "Auto A1"
+        },
+        {
+          "label": "WB Shift",
+          "value": "A1.50 G0.75"
+        },
+        {
+          "label": "Active D-Lighting",
+          "value": "Off / Low"
+        },
+        {
+          "label": "EV compensation",
+          "value": "-2/3 to +1/3"
+        }
+      ],
+      "cover": {
+        "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-sample-01.jpg",
+        "width": 1000,
+        "height": 750
+      },
+      "gallery": [
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-sample-01.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-08.jpg",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-sample-06.jpg",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-sample-02-1.jpg",
+          "width": 666,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-07.jpg",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-21.jpg",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-15.jpg",
+          "width": 792,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-sample-04.jpg",
+          "width": 800,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-12.jpg",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/third-party/serbanjpg/superia-premium-400-nikon-recipe/superia-premium-nikon-zf-19-1.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      ]
+    }
+  ]
+}
