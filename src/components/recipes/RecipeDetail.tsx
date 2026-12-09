@@ -27,17 +27,19 @@ export function RecipeDetail({ recipe, creator, isSaved, onToggleSaved, onClose 
       >
         {recipe && (
           <>
-            {/* On mobile the close button sits on the photo, so it needs its own backdrop. */}
-            <DialogClose
-              aria-label="关闭"
-              className="absolute top-3 right-3 z-10 inline-flex size-9 items-center justify-center rounded-full bg-black/55 text-white ring-1 ring-white/15 backdrop-blur-md transition-colors hover:bg-black/75 focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none md:bg-transparent md:text-muted-foreground md:ring-0 md:backdrop-blur-none md:hover:bg-muted md:hover:text-foreground"
-            >
-              <XIcon className="size-4" />
-            </DialogClose>
             <div className="flex max-h-[45vh] items-center justify-center bg-neutral-950 md:max-h-[92vh]">
               <RecipeImage recipe={recipe} fit="contain" priority className="max-h-[inherit] w-full bg-neutral-950" />
             </div>
-            <DetailPanel recipe={recipe} creator={creator} isSaved={isSaved} onToggleSaved={onToggleSaved} />
+            {/* The close button lives on the panel, outside its scroller, so it stays put while the details scroll. */}
+            <div className="relative min-h-0">
+              <DetailPanel recipe={recipe} creator={creator} isSaved={isSaved} onToggleSaved={onToggleSaved} />
+              <DialogClose
+                aria-label="关闭"
+                className="absolute top-3 right-3 z-10 inline-flex size-9 items-center justify-center rounded-full bg-popover/85 text-muted-foreground ring-1 ring-border/70 backdrop-blur-md transition-colors hover:bg-muted hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none"
+              >
+                <XIcon className="size-4" />
+              </DialogClose>
+            </div>
           </>
         )}
       </DialogContent>
