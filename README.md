@@ -64,3 +64,13 @@ src/app/api/thumb/              样片代理
 ```
 
 筛选、排序、分组和当前打开的方案都保存在 URL 里，可以直接分享链接。
+
+## 许可证
+
+代码以 [MIT](LICENSE) 许可证开源。MIT 许可证只覆盖本仓库的代码，不覆盖以下内容：
+
+- 尼康云创的色彩方案、样片与参数（`src/data/recipes.json`），版权归尼康及各位创作者所有；
+- 官方配方的 NP3 文件（`public/official-np3/`），取自 [shouryan01/Nikon-Recipes](https://github.com/shouryan01/Nikon-Recipes)，版权归尼康及各位创作者所有；
+- 第三方滤镜的样片与 NP3 文件（`public/third-party/`），版权归各自作者所有，仅供个人使用。
+
+如果你是上述内容的作者并希望移除，请提 issue。
