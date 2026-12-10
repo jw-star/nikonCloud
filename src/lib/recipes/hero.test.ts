@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { pickHeroRecipes } from "./hero";
+import { FEATURED_HERO_IDS, pickHeroRecipes } from "./hero";
 import type { Recipe } from "./types";
 
 const make = (id: string, width: number, height: number) => ({ id, width, height }) as Recipe;
@@ -18,5 +18,21 @@ describe("pickHeroRecipes", () => {
   test("returns null when there are fewer than three recipes", () => {
     expect(pickHeroRecipes([make("a", 3, 2), make("b", 3, 2)])).toBeNull();
     expect(pickHeroRecipes([])).toBeNull();
+  });
+});
+
+describe("pickHeroRecipes with featured recipes", () => {
+  const pool = [make("l1", 3, 2), make("p1", 2, 3), make("l2", 3, 2), make("f1", 2, 3), make("f2", 2, 3), make("f3", 3, 2)];
+
+  test("shows the featured recipes in the given order", () => {
+    expect(pickHeroRecipes(pool, ["f1", "f2", "f3"])?.map((r) => r.id)).toEqual(["f1", "f2", "f3"]);
+  });
+
+  test("falls back to the automatic pick when a featured recipe is gone", () => {
+    expect(pickHeroRecipes(pool, ["f1", "missing", "f3"])?.map((r) => r.id)).toEqual(["l1", "p1", "l2"]);
+  });
+
+  test("features three recipes", () => {
+    expect(FEATURED_HERO_IDS).toHaveLength(3);
   });
 });
