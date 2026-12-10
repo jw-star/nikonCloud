@@ -1,7 +1,8 @@
 "use client";
 
 import { MotionConfig } from "motion/react";
-import { useDeferredValue, useMemo } from "react";
+import { useCallback, useDeferredValue, useMemo } from "react";
+import { PickingGuide } from "@/components/guide/PickingGuide";
 import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { ThirdPartyBrowser } from "@/components/third-party/ThirdPartyBrowser";
 import { useCatalogSource } from "@/hooks/useCatalogSource";
@@ -9,7 +10,9 @@ import { useRecipeFilters } from "@/hooks/useRecipeFilters";
 import { useWishlist } from "@/hooks/useWishlist";
 import { cameraOptions, filterRecipes, groupRecipes, sortRecipes } from "@/lib/recipes/filter";
 import type { RecipeDataset } from "@/lib/recipes/types";
+import type { GuideRecipeRef } from "@/lib/guide/picking-guide";
 import type { ThirdPartyRecipe } from "@/lib/third-party/types";
+import { replaceUrl } from "@/lib/url-state";
 import { CatalogTabs } from "./CatalogTabs";
 import { MasonryGrid } from "./MasonryGrid";
 import { RecipeDetail } from "./RecipeDetail";
@@ -52,8 +55,19 @@ export function RecipeBrowser({ data, thirdParty }: RecipeBrowserProps) {
       onChange={setSource}
     />
   );
+  const thirdPartyIds = useMemo(() => new Set(thirdParty.map((r) => r.id)), [thirdParty]);
+  const isGuidePickAvailable = useCallback(
+    (ref: GuideRecipeRef) => (ref.catalog === "official" ? byId.has(ref.id) : thirdPartyIds.has(ref.id)),
+    [byId, thirdPartyIds],
+  );
+  const openGuidePick = useCallback((ref: GuideRecipeRef) => {
+    // Jump straight to the recipe in its catalogue; other filters are dropped so it is in view.
+    replaceUrl(new URLSearchParams(ref.catalog === "third" ? { src: "third", r: ref.id } : { r: ref.id }));
+  }, []);
+
   const actions = (
     <>
+      <PickingGuide isAvailable={isGuidePickAvailable} onOpenRecipe={openGuidePick} />
       <WishlistSheet
         recipes={savedRecipes}
         onOpen={(id) => {
