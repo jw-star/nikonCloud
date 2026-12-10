@@ -50,3 +50,17 @@ export interface RecipeDataset {
   creators: Creator[];
   recipes: Recipe[];
 }
+
+/** An NP3 file for an official recipe, served from public/official-np3/. */
+export interface OfficialNp3File {
+  url: string;
+  name: string;
+  size: number;
+}
+
+export interface OfficialNp3Dataset {
+  source: { name: string; url: string; commit: string };
+  importedAt: string;
+  /** Keyed by recipe id. */
+  files: Record<string, OfficialNp3File>;
+}

@@ -9,7 +9,7 @@ import { useCatalogSource } from "@/hooks/useCatalogSource";
 import { useRecipeFilters } from "@/hooks/useRecipeFilters";
 import { useWishlist } from "@/hooks/useWishlist";
 import { cameraOptions, filterRecipes, groupRecipes, sortRecipes } from "@/lib/recipes/filter";
-import type { RecipeDataset } from "@/lib/recipes/types";
+import type { OfficialNp3File, RecipeDataset } from "@/lib/recipes/types";
 import type { GuideRecipeRef } from "@/lib/guide/picking-guide";
 import type { ThirdPartyRecipe } from "@/lib/third-party/types";
 import { replaceUrl } from "@/lib/url-state";
@@ -21,10 +21,12 @@ import { WishlistSheet } from "./WishlistSheet";
 
 interface RecipeBrowserProps {
   data: RecipeDataset;
+  /** NP3 files for official recipes, keyed by recipe id. */
+  np3Files: Readonly<Record<string, OfficialNp3File>>;
   thirdParty: readonly ThirdPartyRecipe[];
 }
 
-export function RecipeBrowser({ data, thirdParty }: RecipeBrowserProps) {
+export function RecipeBrowser({ data, np3Files, thirdParty }: RecipeBrowserProps) {
   const [source, setSource] = useCatalogSource();
   const { filters, setFilters, resetFilters, selectedId, setSelectedId } = useRecipeFilters();
   const wishlist = useWishlist();
@@ -117,6 +119,7 @@ export function RecipeBrowser({ data, thirdParty }: RecipeBrowserProps) {
       <RecipeDetail
         recipe={selected}
         creator={selected ? creatorsById.get(selected.creatorId) : undefined}
+        np3File={selected ? np3Files[selected.id] : undefined}
         isSaved={selected ? wishlist.has(selected.id) : false}
         onToggleSaved={wishlist.toggle}
         onClose={() => setSelectedId(null)}

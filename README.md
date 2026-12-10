@@ -12,6 +12,7 @@ pnpm scrape    # 抓取最新方案，写入 src/data/recipes.json（约 2 分�
 pnpm import:serbanjpg  # 从 src/static/offline 导入第三方 NP3（需 macOS 的 sips 压缩图片）
 pnpm import:scott      # 在线抓取 Scott Tucker 的 NP3 与样片（需 curl 与 sips）
 pnpm import:blair      # 在线抓取 Blair Maynes 的 NP3 与样片（需 curl 与 sips）
+pnpm import:official-np3  # 从 GitHub shouryan01/Nikon-Recipes 匹配官方配方的 NP3（scrape 新增方案后重跑）
 pnpm test      # 单元测试
 pnpm build     # 生产构建
 ```

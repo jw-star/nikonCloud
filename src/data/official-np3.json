@@ -1,0 +1,720 @@
+{
+  "source": {
+    "name": "shouryan01/Nikon-Recipes",
+    "url": "https://github.com/shouryan01/Nikon-Recipes",
+    "commit": "e3b71fb9f34437fdf7a4ac7a080303003217f9f2"
+  },
+  "importedAt": "2026-12-10T09:45:26.977Z",
+  "files": {
+    "01K7JQEDRNZA10TDWEW8JH05S2": {
+      "url": "/official-np3/24Look_24Frames.NP3",
+      "name": "24Look_24Frames.NP3",
+      "size": 978
+    },
+    "01JMB9VD4MYTCWB9G2G0FVAXRX": {
+      "url": "/official-np3/AirGreen_Gunji.NP3",
+      "name": "AirGreen_Gunji.NP3",
+      "size": 978
+    },
+    "01JMB9VDG9D326HJ9KF7RRH0SF": {
+      "url": "/official-np3/At%20Dusk_Woo.NP3",
+      "name": "At Dusk_Woo.NP3",
+      "size": 392
+    },
+    "01HXE5FPG20S6B3RMVYSVFVWX6": {
+      "url": "/official-np3/BleachBlue_Aparupa.NP3",
+      "name": "BleachBlue_Aparupa.NP3",
+      "size": 392
+    },
+    "01JAWAKHWW7ZN6RNX3Z6E05GFN": {
+      "url": "/official-np3/BlueHour_Luna.NP3",
+      "name": "BlueHour_Luna.NP3",
+      "size": 392
+    },
+    "01HXE5FNHXJQ3VNP2JP2QN2GFD": {
+      "url": "/official-np3/BlueM_LUIZCLAS.NP3",
+      "name": "BlueM_LUIZCLAS.NP3",
+      "size": 978
+    },
+    "01KHT38TKSZDXJD9R5P946Q67K": {
+      "url": "/official-np3/Bluegrain_jyota.NP3",
+      "name": "Bluegrain_jyota.NP3",
+      "size": 392
+    },
+    "01HXE5FNVE8WR3YEKNBVYFA4G2": {
+      "url": "/official-np3/BohoLook_EmilieH.NP3",
+      "name": "BohoLook_EmilieH.NP3",
+      "size": 978
+    },
+    "01JMB9VCN3ZQHNTG9NFJTW0RRH": {
+      "url": "/official-np3/BritFilmBW_Vincent.NP3",
+      "name": "BritFilmBW_Vincent.NP3",
+      "size": 392
+    },
+    "01K5QHM4W5A13YKBFMDE9E6AYB": {
+      "url": "/official-np3/CINENigRed_Fuji.NP3",
+      "name": "CINENigRed_Fuji.NP3",
+      "size": 392
+    },
+    "01JZH7RFDVW72KB0TGWB53ST73": {
+      "url": "/official-np3/CRYSClear_Eisuke.NP3",
+      "name": "CRYSClear_Eisuke.NP3",
+      "size": 392
+    },
+    "01K7JQEDFX9T5H7B0QQEPFN8ZH": {
+      "url": "/official-np3/CafeCat_yw.NP3",
+      "name": "CafeCat_yw.NP3",
+      "size": 392
+    },
+    "01JSBM3004K48WEHF7JRSGCX9J": {
+      "url": "/official-np3/CallItLove_Faloo%20Mi.NP3",
+      "name": "CallItLove_Faloo Mi.NP3",
+      "size": 978
+    },
+    "01JD1PCZCT6ZJPHZDVYQF4EG5K": {
+      "url": "/official-np3/CalmBreeze_Dondre.NP3",
+      "name": "CalmBreeze_Dondre.NP3",
+      "size": 392
+    },
+    "01K7JQEDMX051ZFVR4GW77D1DW": {
+      "url": "/official-np3/Catgrain_yw.NP3",
+      "name": "Catgrain_yw.NP3",
+      "size": 392
+    },
+    "01KBXXF22H2DY0SWWHV97HSF1X": {
+      "url": "/official-np3/CineAchromic.NP3",
+      "name": "CineAchromic.NP3",
+      "size": 392
+    },
+    "01KBXXF26T67KZHYSJBP1W7FF5": {
+      "url": "/official-np3/CineBias-BB.NP3",
+      "name": "CineBias-BB.NP3",
+      "size": 392
+    },
+    "01KBXXF18ZDT78F9SRZ3DZB4P3": {
+      "url": "/official-np3/CineBias-C.NP3",
+      "name": "CineBias-C.NP3",
+      "size": 978
+    },
+    "01KBXXF1EC65Z80ES509F9SXWE": {
+      "url": "/official-np3/CineBias-CC.NP3",
+      "name": "CineBias-CC.NP3",
+      "size": 978
+    },
+    "01KBXXF1371PEEHWV7SBTX858C": {
+      "url": "/official-np3/CineBias-T.NP3",
+      "name": "CineBias-T.NP3",
+      "size": 978
+    },
+    "01KBXXF1RJ6E03K340TZNDB6NC": {
+      "url": "/official-np3/CineBias-TC.NP3",
+      "name": "CineBias-TC.NP3",
+      "size": 978
+    },
+    "01KBXXF1KNQTJ71NTQ76KT1326": {
+      "url": "/official-np3/CineBias-WC.NP3",
+      "name": "CineBias-WC.NP3",
+      "size": 978
+    },
+    "01KBXXF1Y3C8R3DNXF1B1STXP5": {
+      "url": "/official-np3/CineBiasOffset.NP3",
+      "name": "CineBiasOffset.NP3",
+      "size": 392
+    },
+    "01KBXXF0YQTNH1QAZPHRFS0YFG": {
+      "url": "/official-np3/CineBias_RED.NP3",
+      "name": "CineBias_RED.NP3",
+      "size": 392
+    },
+    "01HXE5FPBPHS9GGHQCP3QXCAH9": {
+      "url": "/official-np3/CineBlue_BrandonW.NP3",
+      "name": "CineBlue_BrandonW.NP3",
+      "size": 978
+    },
+    "01HXE5FND66VMWD4MGJBRC2ETV": {
+      "url": "/official-np3/CineM_LUIZCLAS.NP3",
+      "name": "CineM_LUIZCLAS.NP3",
+      "size": 978
+    },
+    "01J6VDR8G88PECXHW5969JYHRG": {
+      "url": "/official-np3/CloudyForest_Y2.NP3",
+      "name": "CloudyForest_Y2.NP3",
+      "size": 392
+    },
+    "01J6VDR8P897ZN0E3BJFYRKRAQ": {
+      "url": "/official-np3/ClrPortrait_TSakai.NP3",
+      "name": "ClrPortrait_TSakai.NP3",
+      "size": 978
+    },
+    "01JSBM30N55AJV4SKKHFHGYX2H": {
+      "url": "/official-np3/Coastal%20Glow_NM.NP3",
+      "name": "Coastal Glow_NM.NP3",
+      "size": 978
+    },
+    "01JD1PCY1QC69XMZ4PBG7T38ND": {
+      "url": "/official-np3/ColorSplash_Gilmar.NP3",
+      "name": "ColorSplash_Gilmar.NP3",
+      "size": 392
+    },
+    "01JD1PCYRNCBES85KAZR2PG56G": {
+      "url": "/official-np3/CozyAutumn_Leno.NP3",
+      "name": "CozyAutumn_Leno.NP3",
+      "size": 392
+    },
+    "01K5QHM40RQJ7QJK01SSBW9PHF": {
+      "url": "/official-np3/Cyanora_EyesOfBelga.NP3",
+      "name": "Cyanora_EyesOfBelga.NP3",
+      "size": 978
+    },
+    "01HXE5FP0GF51ZP6W7H9Y249P5": {
+      "url": "/official-np3/DGFilmLook_DannyG.NP3",
+      "name": "DGFilmLook_DannyG.NP3",
+      "size": 392
+    },
+    "01JD1PCYMSJVRHS9XB7DDE1YF5": {
+      "url": "/official-np3/DawnHues_Leno.NP3",
+      "name": "DawnHues_Leno.NP3",
+      "size": 392
+    },
+    "01JMB9VDQBCHHWAY568MGW52VX": {
+      "url": "/official-np3/EmotionalB%26W_Wazika.NP3",
+      "name": "EmotionalB&W_Wazika.NP3",
+      "size": 392
+    },
+    "01JMB9VCW9GSDAQYYFS7RQ0EHT": {
+      "url": "/official-np3/EuroFilmBW_Vincent.NP3",
+      "name": "EuroFilmBW_Vincent.NP3",
+      "size": 392
+    },
+    "01K5QHM4FXE2FWRHTFQ5F40CX1": {
+      "url": "/official-np3/FadedBlue_Hinami.NP3",
+      "name": "FadedBlue_Hinami.NP3",
+      "size": 392
+    },
+    "01JMB9VE78WVP9BBVFVCDPYT44": {
+      "url": "/official-np3/Fern_IanHarland.NP3",
+      "name": "Fern_IanHarland.NP3",
+      "size": 978
+    },
+    "01JD1PCYWNRYS94FZEKD85Z38M": {
+      "url": "/official-np3/FilmPop_Leno.NP3",
+      "name": "FilmPop_Leno.NP3",
+      "size": 392
+    },
+    "01JSBM2ZVF6SX4VSEK76K1VGJQ": {
+      "url": "/official-np3/Filmic_Fabio.NP3",
+      "name": "Filmic_Fabio.NP3",
+      "size": 978
+    },
+    "01JMB9VEJDVDDTRBMNRQT2WQDB": {
+      "url": "/official-np3/GlowUp_Preston.NP3",
+      "name": "GlowUp_Preston.NP3",
+      "size": 392
+    },
+    "01JMB9VEB2P57A2AP488JM0YEG": {
+      "url": "/official-np3/Glow_IanHarland.NP3",
+      "name": "Glow_IanHarland.NP3",
+      "size": 978
+    },
+    "01KBXXF0C2RHQ5YGC4XQBMCT9T": {
+      "url": "/official-np3/GoldenBrownSiinapse.NP3",
+      "name": "GoldenBrownSiinapse.NP3",
+      "size": 392
+    },
+    "01HXE5FNPN749Q8MNKH5GAFFJE": {
+      "url": "/official-np3/GoldenDusk_EmilieH.NP3",
+      "name": "GoldenDusk_EmilieH.NP3",
+      "size": 978
+    },
+    "01JD1PCYBQ1NC4F72FWHY9FEFV": {
+      "url": "/official-np3/GoldenHourGlow_DAnn.NP3",
+      "name": "GoldenHourGlow_DAnn.NP3",
+      "size": 978
+    },
+    "01KHT38TXS6D5MYA686EV032E8": {
+      "url": "/official-np3/Golden_Grid_LKJ.NP3",
+      "name": "Golden_Grid_LKJ.NP3",
+      "size": 392
+    },
+    "01K5QHM5083QWHFG2FVX9JKK08": {
+      "url": "/official-np3/Green%20Soul_Wong.NP3",
+      "name": "Green Soul_Wong.NP3",
+      "size": 392
+    },
+    "01JSBM30C161CNK36288WS581P": {
+      "url": "/official-np3/HKReminisce_Hiuman.NP3",
+      "name": "HKReminisce_Hiuman.NP3",
+      "size": 392
+    },
+    "01JAWAKH9G5P4EGMQ4CSJPYYFV": {
+      "url": "/official-np3/HT%20Harmony_HanaaT.NP3",
+      "name": "HT Harmony_HanaaT.NP3",
+      "size": 392
+    },
+    "01JD1PD000JN9FZWKG2CFFBTZV": {
+      "url": "/official-np3/HazyMemories_Julia.NP3",
+      "name": "HazyMemories_Julia.NP3",
+      "size": 392
+    },
+    "01JSBM2ZNK7MH02S5HK9XXGGHZ": {
+      "url": "/official-np3/Heartwarming_YoheiS.NP3",
+      "name": "Heartwarming_YoheiS.NP3",
+      "size": 978
+    },
+    "01JD1PCXH2HKADD09AZZ80CN30": {
+      "url": "/official-np3/Hidamari_Haruka.NP3",
+      "name": "Hidamari_Haruka.NP3",
+      "size": 392
+    },
+    "01KVCGDE8ZKQX09ZWRZPX2JEVC": {
+      "url": "/official-np3/HoneyTale_MASAYA.NP3",
+      "name": "HoneyTale_MASAYA.NP3",
+      "size": 392
+    },
+    "01JMB9VE4FKTTX53NZCCK26YE2": {
+      "url": "/official-np3/Honey_IanHarland.NP3",
+      "name": "Honey_IanHarland.NP3",
+      "size": 978
+    },
+    "01JD1PCZVJ3EVDD5AAHH0239VB": {
+      "url": "/official-np3/IndoorHarmony_Julia.NP3",
+      "name": "IndoorHarmony_Julia.NP3",
+      "size": 392
+    },
+    "01JSBM2ZEX270CEBQA94M3MKCC": {
+      "url": "/official-np3/Japanesque_Arashida.NP3",
+      "name": "Japanesque_Arashida.NP3",
+      "size": 978
+    },
+    "01JD1PCXMJ2WCCC0NNARQCNAXN": {
+      "url": "/official-np3/Kota-Green_TAKASU.NP3",
+      "name": "Kota-Green_TAKASU.NP3",
+      "size": 392
+    },
+    "01JMB9VENWYEJXETAGCVZX1BRN": {
+      "url": "/official-np3/MNightBlush_Preston.NP3",
+      "name": "MNightBlush_Preston.NP3",
+      "size": 392
+    },
+    "01KHT38TCEXKXBA3TFE9TEEC2P": {
+      "url": "/official-np3/MOSS_Nagisa.NP3",
+      "name": "MOSS_Nagisa.NP3",
+      "size": 978
+    },
+    "01JMB9VDBRTE5H7ACV40V179F2": {
+      "url": "/official-np3/MV%20Green%20Orange_Woo.NP3",
+      "name": "MV Green Orange_Woo.NP3",
+      "size": 392
+    },
+    "01JD1PCXC831RAQFETNFMMQSDT": {
+      "url": "/official-np3/MatteBlueGray_tanco.NP3",
+      "name": "MatteBlueGray_tanco.NP3",
+      "size": 978
+    },
+    "01J6VDR8WCM5MAX2GFH5Q69YQ9": {
+      "url": "/official-np3/MoistureGn_HirokiN.NP3",
+      "name": "MoistureGn_HirokiN.NP3",
+      "size": 978
+    },
+    "01JMB9VDT6N0J0KX3XMHA9XK0K": {
+      "url": "/official-np3/MoodyGr_BrittanyK.NP3",
+      "name": "MoodyGr_BrittanyK.NP3",
+      "size": 392
+    },
+    "01JD1PCXWTXA42DCNKZ6QYHV5V": {
+      "url": "/official-np3/MoodyShadows_Gilmar.NP3",
+      "name": "MoodyShadows_Gilmar.NP3",
+      "size": 392
+    },
+    "01KBXXF0RDC6BS04PVMDDMWRZG": {
+      "url": "/official-np3/MovieG%26O_InstantF.NP3",
+      "name": "MovieG&O_InstantF.NP3",
+      "size": 392
+    },
+    "01JAWAKHJ0DG7KCBY6BNAW4271": {
+      "url": "/official-np3/Nature_Links.NP3",
+      "name": "Nature_Links.NP3",
+      "size": 978
+    },
+    "01HXE5FP854H5ZK91KQEKKFZ07": {
+      "url": "/official-np3/NeonGlow_BrandonW.NP3",
+      "name": "NeonGlow_BrandonW.NP3",
+      "size": 978
+    },
+    "01JD1PCZ7JVX56RTKPKD3MSDQ3": {
+      "url": "/official-np3/NightsLike_Dondre.NP3",
+      "name": "NightsLike_Dondre.NP3",
+      "size": 392
+    },
+    "01JD1PCY7SZNNA1QQ9R1C6MP6H": {
+      "url": "/official-np3/PainterlyLight_DAnn.NP3",
+      "name": "PainterlyLight_DAnn.NP3",
+      "size": 392
+    },
+    "01JZH7RFN4W745B4EMV5H4M1VG": {
+      "url": "/official-np3/Pale%20Tale_Yuri.NP3",
+      "name": "Pale Tale_Yuri.NP3",
+      "size": 978
+    },
+    "01HXE5FMYG3XYEQ34541408X04": {
+      "url": "/official-np3/PastelNos_TSakai.NP3",
+      "name": "PastelNos_TSakai.NP3",
+      "size": 978
+    },
+    "01JMB9VD7W35ZE9HC8SNVTD65B": {
+      "url": "/official-np3/Pastelpink_Yuki.NP3",
+      "name": "Pastelpink_Yuki.NP3",
+      "size": 978
+    },
+    "01KHT38TRBAQS8A6RP32XSD5S6": {
+      "url": "/official-np3/PinkWater_HYEYA.NP3",
+      "name": "PinkWater_HYEYA.NP3",
+      "size": 392
+    },
+    "01JD1PCXSJWWAEJWDN5WQD64Q7": {
+      "url": "/official-np3/PrimaryPop_Gilmar.NP3",
+      "name": "PrimaryPop_Gilmar.NP3",
+      "size": 978
+    },
+    "01HXE5FN893492G9R1G225Y2ER": {
+      "url": "/official-np3/PurpleM_LUIZCLAS.NP3",
+      "name": "PurpleM_LUIZCLAS.NP3",
+      "size": 978
+    },
+    "01KHT38T5MCDKVXT5MHP73MT22": {
+      "url": "/official-np3/QUIET_Nagisa.NP3",
+      "name": "QUIET_Nagisa.NP3",
+      "size": 978
+    },
+    "01HXE5FN2K5ZZHMG9WYMYHNH9T": {
+      "url": "/official-np3/RedM_LUIZCLAS.NP3",
+      "name": "RedM_LUIZCLAS.NP3",
+      "size": 978
+    },
+    "01JSBM2Z2DWYYZMBNQDQ9HTHPZ": {
+      "url": "/official-np3/RoseOldFilm_hinano.NP3",
+      "name": "RoseOldFilm_hinano.NP3",
+      "size": 978
+    },
+    "01J6VDR91SGX7PJB31RHKBA03P": {
+      "url": "/official-np3/SetouchiBlue_Noci.NP3",
+      "name": "SetouchiBlue_Noci.NP3",
+      "size": 392
+    },
+    "01JMB9VDXP5CZ9K4F26G4YEN6Q": {
+      "url": "/official-np3/ShadeFall_BrittanyK.NP3",
+      "name": "ShadeFall_BrittanyK.NP3",
+      "size": 392
+    },
+    "01JSBM2ZAPT0J374SWW93WKKQX": {
+      "url": "/official-np3/SkyMistFilm_hinano.NP3",
+      "name": "SkyMistFilm_hinano.NP3",
+      "size": 978
+    },
+    "01JSBM311F0ZRVVKAGZFCFK5CW": {
+      "url": "/official-np3/Soft%20Vivid_Vijay.NP3",
+      "name": "Soft Vivid_Vijay.NP3",
+      "size": 392
+    },
+    "01JD1PCZ1NPAX794XEKESGRH2J": {
+      "url": "/official-np3/SoftFilm_Leno.NP3",
+      "name": "SoftFilm_Leno.NP3",
+      "size": 392
+    },
+    "01JSBM307K7JMYSFVKW44VMQTY": {
+      "url": "/official-np3/SoftGlow_Harpreet.NP3",
+      "name": "SoftGlow_Harpreet.NP3",
+      "size": 978
+    },
+    "01JD1PCZNP54WXSHZYMFPSG0Y2": {
+      "url": "/official-np3/SummerShine_Dondre.NP3",
+      "name": "SummerShine_Dondre.NP3",
+      "size": 978
+    },
+    "01K5QHM44W6B5D91WA23C9J7NH": {
+      "url": "/official-np3/Summertime_Zerletti.NP3",
+      "name": "Summertime_Zerletti.NP3",
+      "size": 392
+    },
+    "01JD1PD03DGSKT94S8DZRP7AP0": {
+      "url": "/official-np3/SunkissedCool_Julia.NP3",
+      "name": "SunkissedCool_Julia.NP3",
+      "size": 392
+    },
+    "01JD1PD06VNC5S3ED7EDKK1AMM": {
+      "url": "/official-np3/SunkissedWarm_Julia.NP3",
+      "name": "SunkissedWarm_Julia.NP3",
+      "size": 392
+    },
+    "01JD1PCY4MKBH4NXB97ZW5B679": {
+      "url": "/official-np3/SunlightHappy_DAnn.NP3",
+      "name": "SunlightHappy_DAnn.NP3",
+      "size": 392
+    },
+    "01JSBM30GMSQB908F9P1W09QCS": {
+      "url": "/official-np3/SunsetFilm_JKBoy.NP3",
+      "name": "SunsetFilm_JKBoy.NP3",
+      "size": 392
+    },
+    "01JD1PCX8Y93G7AMHF0SB2KSCT": {
+      "url": "/official-np3/SunsetGlow_Mikan.NP3",
+      "name": "SunsetGlow_Mikan.NP3",
+      "size": 978
+    },
+    "01JD1PCYJCV7PJAKWQ1JBQCTN7": {
+      "url": "/official-np3/SunsetReset_Baek.NP3",
+      "name": "SunsetReset_Baek.NP3",
+      "size": 392
+    },
+    "01HXE5FP3WYNBFPBS14AKGR9CV": {
+      "url": "/official-np3/T%26O_BrandonW.NP3",
+      "name": "T&O_BrandonW.NP3",
+      "size": 392
+    },
+    "01JD1PCX4339YR090MMN19NP7F": {
+      "url": "/official-np3/TenderClear_FukaK.NP3",
+      "name": "TenderClear_FukaK.NP3",
+      "size": 978
+    },
+    "01JAWAKHQ8B1J3TXXQSNTQGC5H": {
+      "url": "/official-np3/TexturedDocmntry_MS.NP3",
+      "name": "TexturedDocmntry_MS.NP3",
+      "size": 392
+    },
+    "01JD1PCWXCJMXA8207GAAKB701": {
+      "url": "/official-np3/Turquoise_Blue_Yuki.NP3",
+      "name": "Turquoise_Blue_Yuki.NP3",
+      "size": 978
+    },
+    "01JMB9VCZPDZXVV4ZB6661ZWSE": {
+      "url": "/official-np3/USAFilmBW_Vincent.NP3",
+      "name": "USAFilmBW_Vincent.NP3",
+      "size": 392
+    },
+    "01K5QHM4QNY3W8NXXJ1PAB1HCB": {
+      "url": "/official-np3/VINTAGEFla_Fuji.NP3",
+      "name": "VINTAGEFla_Fuji.NP3",
+      "size": 978
+    },
+    "01K5QHM4KXNE4DR6Z6FF34TEEF": {
+      "url": "/official-np3/VINTAGEPort_Fuji.NP3",
+      "name": "VINTAGEPort_Fuji.NP3",
+      "size": 392
+    },
+    "01KBXXF0KKEPXYHC4S3PGVWSRS": {
+      "url": "/official-np3/VINTAGE_FILM_Ludwig.NP3",
+      "name": "VINTAGE_FILM_Ludwig.NP3",
+      "size": 392
+    },
+    "01K5QHM4AE43VVW000SENQ108V": {
+      "url": "/official-np3/Vibrant_Lamoureux.NP3",
+      "name": "Vibrant_Lamoureux.NP3",
+      "size": 392
+    },
+    "01JMB9VE11JMA47FD2NC94J5A9": {
+      "url": "/official-np3/VintageA_BrittanyK.NP3",
+      "name": "VintageA_BrittanyK.NP3",
+      "size": 392
+    },
+    "01HXE5FMRFHVM4S2P78B1K15AM": {
+      "url": "/official-np3/VintageM_TSakai.NP3",
+      "name": "VintageM_TSakai.NP3",
+      "size": 978
+    },
+    "01KVCGDEJXQB9JEMS7D8X0PVYX": {
+      "url": "/official-np3/VintageTouch_Amy.NP3",
+      "name": "VintageTouch_Amy.NP3",
+      "size": 978
+    },
+    "01JMB9VEFB835A5N232FVEWHA3": {
+      "url": "/official-np3/VintageVibe_Preston.NP3",
+      "name": "VintageVibe_Preston.NP3",
+      "size": 392
+    },
+    "01JSBM30XWQ6GG4XK0KSZ3FQEK": {
+      "url": "/official-np3/VitalityFilm_Pmango.NP3",
+      "name": "VitalityFilm_Pmango.NP3",
+      "size": 392
+    },
+    "01JSBM30T7ZBDW1M9YQ09MNN63": {
+      "url": "/official-np3/Warm%20Street_Ben.NP3",
+      "name": "Warm Street_Ben.NP3",
+      "size": 392
+    },
+    "01JAWAKJ0QXZDSWW9E11TH419Z": {
+      "url": "/official-np3/WarmDimLight_Luna.NP3",
+      "name": "WarmDimLight_Luna.NP3",
+      "size": 392
+    },
+    "01J6VDR8901GMQMP1JA12XZ2SX": {
+      "url": "/official-np3/WarmPortrait_Y2.NP3",
+      "name": "WarmPortrait_Y2.NP3",
+      "size": 978
+    },
+    "01JMB9VDKSX2WP766PMPVD0CY2": {
+      "url": "/official-np3/WarmtonedPtt_Wazika.NP3",
+      "name": "WarmtonedPtt_Wazika.NP3",
+      "size": 392
+    },
+    "01K5QHM3SDXSK0DV584WR2D5G3": {
+      "url": "/official-np3/Winter%20Hues_Eeva.NP3",
+      "name": "Winter Hues_Eeva.NP3",
+      "size": 978
+    },
+    "01K7JQED9DTF1X4ZBKTJF7CDXZ": {
+      "url": "/official-np3/Yuragi_Hinami.NP3",
+      "name": "Yuragi_Hinami.NP3",
+      "size": 392
+    },
+    "01HXE7766TYK2PVRYGK4Q6W8G0": {
+      "url": "/official-np3/BleachBypass_01a.NP3",
+      "name": "BleachBypass_01a.NP3",
+      "size": 392
+    },
+    "01HXE7775T5BN1SAEG0WSZ6F6E": {
+      "url": "/official-np3/ClrMode_Bu_01a.NP3",
+      "name": "ClrMode_Bu_01a.NP3",
+      "size": 392
+    },
+    "01HXE7770AY1EDWX24SKDS67XF": {
+      "url": "/official-np3/ClrMode_Bu_01b.NP3",
+      "name": "ClrMode_Bu_01b.NP3",
+      "size": 392
+    },
+    "01HXE776V93CCA109293ABN8QD": {
+      "url": "/official-np3/ClrMode_Gn_01a.NP3",
+      "name": "ClrMode_Gn_01a.NP3",
+      "size": 392
+    },
+    "01HXE776QDMM2GH3WMB80SJ378": {
+      "url": "/official-np3/ClrMode_Gn_01b.NP3",
+      "name": "ClrMode_Gn_01b.NP3",
+      "size": 392
+    },
+    "01HXE777J72YMSA0W5P06A43E8": {
+      "url": "/official-np3/ClrMode_TealOr_01a.NP3",
+      "name": "ClrMode_TealOr_01a.NP3",
+      "size": 392
+    },
+    "01HXE777BYRGXHWVQC3405AAS9": {
+      "url": "/official-np3/ClrMode_TealOr_01b.NP3",
+      "name": "ClrMode_TealOr_01b.NP3",
+      "size": 392
+    },
+    "01HXE776JB5KQ37E7T1JA78S20": {
+      "url": "/official-np3/ClrMode_Ye_01a.NP3",
+      "name": "ClrMode_Ye_01a.NP3",
+      "size": 392
+    },
+    "01HXE776BVJCGYZYCTEPJQP9ZR": {
+      "url": "/official-np3/ClrMode_Ye_01b.NP3",
+      "name": "ClrMode_Ye_01b.NP3",
+      "size": 392
+    },
+    "01HXE77A9Z5F3N9C5XV7P60ECZ": {
+      "url": "/official-np3/Negative_Bu_01a.NP3",
+      "name": "Negative_Bu_01a.NP3",
+      "size": 392
+    },
+    "01HXE77A2K6K6Z4HYFGVMV42TM": {
+      "url": "/official-np3/Negative_Bu_01b.NP3",
+      "name": "Negative_Bu_01b.NP3",
+      "size": 392
+    },
+    "01HXE779MS5G098EA0EH9M4KZS": {
+      "url": "/official-np3/Negative_CyBu_01a.NP3",
+      "name": "Negative_CyBu_01a.NP3",
+      "size": 392
+    },
+    "01HXE779AN00JPSQZFFSWFDBAM": {
+      "url": "/official-np3/Negative_CyBu_01b.NP3",
+      "name": "Negative_CyBu_01b.NP3",
+      "size": 392
+    },
+    "01HXE775PCFTQPPJAX5ZRBGDTX": {
+      "url": "/official-np3/Negative_Cy_01a.NP3",
+      "name": "Negative_Cy_01a.NP3",
+      "size": 392
+    },
+    "01HXE779X9YPE9CZD2G07BDK7E": {
+      "url": "/official-np3/Negative_GnCy_01a.NP3",
+      "name": "Negative_GnCy_01a.NP3",
+      "size": 392
+    },
+    "01HXE779RR64H3G2SRMWR1FBAC": {
+      "url": "/official-np3/Negative_GnCy_01b.NP3",
+      "name": "Negative_GnCy_01b.NP3",
+      "size": 392
+    },
+    "01HXE77966V8FJYVXP1R7CPCWT": {
+      "url": "/official-np3/Negative_RdCy_01a.NP3",
+      "name": "Negative_RdCy_01a.NP3",
+      "size": 392
+    },
+    "01HXE778ZTZW1QE99J8CWXKJD8": {
+      "url": "/official-np3/Negative_RdCy_01b.NP3",
+      "name": "Negative_RdCy_01b.NP3",
+      "size": 392
+    },
+    "01HXE777XRC3T3FA8FNCV872H1": {
+      "url": "/official-np3/Negative_T_01a.NP3",
+      "name": "Negative_T_01a.NP3",
+      "size": 392
+    },
+    "01HXE777QD9B1067WMV45CX6PS": {
+      "url": "/official-np3/Negative_T_01b.NP3",
+      "name": "Negative_T_01b.NP3",
+      "size": 392
+    },
+    "01HXE7761WQ0KT24DZ547E1AQD": {
+      "url": "/official-np3/Negative_YeCy_01a.NP3",
+      "name": "Negative_YeCy_01a.NP3",
+      "size": 392
+    },
+    "01HXE775X8CNFGMNTPMYZ0QYMD": {
+      "url": "/official-np3/Negative_YeCy_02a.NP3",
+      "name": "Negative_YeCy_02a.NP3",
+      "size": 392
+    },
+    "01HXE7788BQFWRRP7NDXC156AV": {
+      "url": "/official-np3/Negative_YeGn_01a.NP3",
+      "name": "Negative_YeGn_01a.NP3",
+      "size": 392
+    },
+    "01HXE778320VAQMVG02C5ASZ5N": {
+      "url": "/official-np3/Negative_YeGn_01b.NP3",
+      "name": "Negative_YeGn_01b.NP3",
+      "size": 392
+    },
+    "01HXE77AMQFSPRFZKZ24KZ4XDF": {
+      "url": "/official-np3/Negative_Ye_01a.NP3",
+      "name": "Negative_Ye_01a.NP3",
+      "size": 392
+    },
+    "01HXE77AEVSPHAHFRCS43W73AR": {
+      "url": "/official-np3/Negative_Ye_01b.NP3",
+      "name": "Negative_Ye_01b.NP3",
+      "size": 392
+    },
+    "01HXE778TTF37VQ4ZE67GAX70G": {
+      "url": "/official-np3/Negative_Ye_02a.NP3",
+      "name": "Negative_Ye_02a.NP3",
+      "size": 392
+    },
+    "01HXE778Q9JW9N49XFQ90F5PQP": {
+      "url": "/official-np3/Negative_Ye_02b.NP3",
+      "name": "Negative_Ye_02b.NP3",
+      "size": 392
+    },
+    "01HXE778JYGDFQY9X9AP8H4G18": {
+      "url": "/official-np3/Negative_Ye_03a.NP3",
+      "name": "Negative_Ye_03a.NP3",
+      "size": 392
+    },
+    "01HXE778FAMYVVJMKMQNF56YDG": {
+      "url": "/official-np3/Negative_Ye_03b.NP3",
+      "name": "Negative_Ye_03b.NP3",
+      "size": 392
+    }
+  }
+}

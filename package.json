@@ -12,7 +12,8 @@
     "test": "vitest run",
     "import:serbanjpg": "node scripts/import-serbanjpg.ts",
     "import:scott": "node scripts/import-scott-tucker.ts",
-    "import:blair": "node scripts/import-blair-maynes.ts"
+    "import:blair": "node scripts/import-blair-maynes.ts",
+    "import:official-np3": "node scripts/import-official-np3.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

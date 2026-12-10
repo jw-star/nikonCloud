@@ -1,11 +1,12 @@
 "use client";
 
 import { cn } from "cn";
-import { ArrowUpRightIcon, XIcon } from "lucide-react";
+import { ArrowUpRightIcon, DownloadIcon, XIcon } from "lucide-react";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { TEXTURE_LABEL, TONE_LABEL, cameraLabel, textureOf } from "@/lib/recipes/filter";
 import { TONE_SWATCH, officialRecipeUrl, formatDate, paramRows, whiteBalanceLabel } from "@/lib/recipes/presentation";
-import type { Creator, Recipe } from "@/lib/recipes/types";
+import type { Creator, OfficialNp3File, Recipe } from "@/lib/recipes/types";
+import { formatFileSize } from "@/lib/third-party/filter";
 import { ParamBars } from "./ParamBars";
 import { RecipeImage } from "./RecipeImage";
 import { WishlistButton } from "./WishlistButton";
@@ -13,12 +14,14 @@ import { WishlistButton } from "./WishlistButton";
 interface RecipeDetailProps {
   recipe: Recipe | null;
   creator: Creator | undefined;
+  /** The recipe's NP3 file, when one is available. */
+  np3File: OfficialNp3File | undefined;
   isSaved: boolean;
   onToggleSaved: (id: string) => void;
   onClose: () => void;
 }
 
-export function RecipeDetail({ recipe, creator, isSaved, onToggleSaved, onClose }: RecipeDetailProps) {
+export function RecipeDetail({ recipe, creator, np3File, isSaved, onToggleSaved, onClose }: RecipeDetailProps) {
   return (
     <Dialog open={recipe !== null} onOpenChange={(open) => !open && onClose()}>
       <DialogContent
@@ -32,7 +35,7 @@ export function RecipeDetail({ recipe, creator, isSaved, onToggleSaved, onClose 
             </div>
             {/* The close button lives on the panel, outside its scroller, so it stays put while the details scroll. */}
             <div className="relative min-h-0">
-              <DetailPanel recipe={recipe} creator={creator} isSaved={isSaved} onToggleSaved={onToggleSaved} />
+              <DetailPanel recipe={recipe} creator={creator} np3File={np3File} isSaved={isSaved} onToggleSaved={onToggleSaved} />
               <DialogClose
                 aria-label="关闭"
                 className="absolute top-3 right-3 z-10 inline-flex size-9 items-center justify-center rounded-full bg-popover/85 text-muted-foreground ring-1 ring-border/70 backdrop-blur-md transition-colors hover:bg-muted hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none"
@@ -50,11 +53,12 @@ export function RecipeDetail({ recipe, creator, isSaved, onToggleSaved, onClose 
 interface DetailPanelProps {
   recipe: Recipe;
   creator: Creator | undefined;
+  np3File: OfficialNp3File | undefined;
   isSaved: boolean;
   onToggleSaved: (id: string) => void;
 }
 
-function DetailPanel({ recipe, creator, isSaved, onToggleSaved }: DetailPanelProps) {
+function DetailPanel({ recipe, creator, np3File, isSaved, onToggleSaved }: DetailPanelProps) {
   const { shot } = recipe;
   const exposure = [shot.focalLength, shot.fNumber && `f/${shot.fNumber}`, shot.exposureTime && `${shot.exposureTime}s`, shot.iso && `ISO ${shot.iso}`]
     .filter(Boolean)
@@ -81,6 +85,18 @@ function DetailPanel({ recipe, creator, isSaved, onToggleSaved }: DetailPanelPro
       </header>
 
       <div className="flex flex-wrap gap-2">
+        {np3File && (
+          <a
+            href={np3File.url}
+            download={np3File.name}
+            aria-label={`下载 ${recipe.title} 的 NP3 文件`}
+            className="inline-flex h-10 items-center gap-2 rounded-full bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-85 focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none"
+          >
+            <DownloadIcon className="size-4" />
+            下载 NP3
+            <span className="font-mono text-[11px] opacity-60">{formatFileSize(np3File.size)}</span>
+          </a>
+        )}
         <WishlistButton variant="solid" isSaved={isSaved} onToggle={() => onToggleSaved(recipe.id)} title={recipe.title} />
         <a
           href={officialRecipeUrl(recipe.id)}
